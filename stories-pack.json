@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "train_station",
+      "emoji": "🚆",
+      "en": "The Lost {bag.en}",
+      "tr": "Kayıp {bag.tr}",
+      "reward": 30,
+      "vars": {
+        "bag": [
+          {"tr": "çanta", "en": "bag", "emoji": "👜"},
+          {"tr": "şemsiye", "en": "umbrella", "emoji": "☂️"},
+          {"tr": "bavul", "en": "suitcase", "emoji": "🧳"}
+        ],
+        "area": [
+          {"tr": "peron", "en": "platform", "emoji": "🚉"},
+          {"tr": "vagon", "en": "car", "emoji": "🚃"},
+          {"tr": "kapı", "en": "door", "emoji": "🚪"}
+        ]
+      },
+      "scenes": [
+        {
+          "emoji": "{bag.emoji}",
+          "pose": "WAVE",
+          "tr": "İstasyonda bir {bag} kayboldu! {Yardım|Help} edelim.",
+          "en": ["Help find it!", "The {bag.en} is lost at the station.", "The {bag.en} is lost at the station today."]
+        },
+        {
+          "emoji": "{area.emoji}",
+          "pose": "WALK",
+          "tr": "{area} yakınında bakalım. {Hızlı|Quick}!",
+          "en": ["Let's look!", "Let's look near the {area.en}.", "Let's look near the {area.en} and check carefully."]
+        },
+        {
+          "emoji": "🚧",
+          "pose": "RUN",
+          "tr": "Önümüzde çok {kalabalık|crowd} var. {Geçmek|Pass} zor!",
+          "en": ["Too many people!", "It is hard to pass the crowd.", "It is hard to pass the crowd of people."],
+          "obstacle": {
+            "en": "The crowd blocks the way!",
+            "tr": "Kalabalık yolu kapattı!",
+            "solvedBy": ["look", "jump", "hide"],
+            "successEn": "You found a way through!",
+            "successTr": "Kalabalığın arasından geçtin!"
+          }
+        },
+        {
+          "emoji": "🔍",
+          "pose": "POWER",
+          "tr": "{bag} yüksek bir {raf|shelf} üstünde. {Dikkat|Careful}!",
+          "en": ["Look up high!", "The {bag.en} is on a high shelf.", "The {bag.en} is on a high shelf, out of reach."],
+          "obstacle": {
+            "en": "The shelf is high!",
+            "tr": "Raf çok yüksek!",
+            "solvedBy": ["jump", "fly", "magnet"],
+            "successEn": "You got it down!",
+            "successTr": "Eşyayı indirdin!"
+          }
+        },
+        {
+          "emoji": "🎉",
+          "pose": "DANCE",
+          "tr": "{bag} sahibine döndü. {Yaşasın|Hooray}!",
+          "en": ["Found it!", "The {bag.en} is back with its owner.", "The {bag.en} is back with its happy owner now."]
+        }
+      ]
+    },
+    {
+      "id": "museum_night",
+      "emoji": "🏛️",
+      "en": "Museum at Night",
+      "tr": "Gece Müzesi",
+      "reward": 40,
+      "vars": {
+        "exhibit": [
+          {"tr": "dinozor", "en": "dinosaur", "emoji": "🦖"},
+          {"tr": "heykel", "en": "statue", "emoji": "🗿"},
+          {"tr": "tablo", "en": "painting", "emoji": "🖼️"}
+        ],
+        "hall": [
+          {"tr": "salon", "en": "hall", "emoji": "🏛️"},
+          {"tr": "koridor", "en": "corridor", "emoji": "🚶"},
+          {"tr": "merdiven", "en": "stairs", "emoji": "🪜"}
+        ]
+      },
+      "scenes": [
+        {
+          "emoji": "🌙",
+          "pose": "WAVE",
+          "tr": "Gece müzede bir {exhibit} hareket etti! {Bak|Look}!",
+          "en": ["Look! It moved!", "The {exhibit.en} moved at night.", "The {exhibit.en} moved at night, all by itself."]
+        },
+        {
+          "emoji": "{hall.emoji}",
+          "pose": "WALK",
+          "tr": "{hall} çok karanlık. {Yavaş|Slow} yürüyelim.",
+          "en": ["It is dark.", "It is very dark there.", "It is very dark there, so we walk slowly."]
+        },
+        {
+          "emoji": "🔦",
+          "pose": "POWER",
+          "tr": "Işıklar {kapalı|off}. {exhibit} yolu kapatıyor.",
+          "en": ["The lights are off.", "The {exhibit.en} blocks the way.", "The lights are off, and the {exhibit.en} blocks the way."],
+          "obstacle": {
+            "en": "The lights are off!",
+            "tr": "Işıklar kapalı!",
+            "solvedBy": ["look", "see", "talk"],
+            "successEn": "You can see now!",
+            "successTr": "Artık görebiliyorsun!"
+          }
+        },
+        {
+          "emoji": "{exhibit.emoji}",
+          "pose": "RUN",
+          "tr": "Yukarıdaki {kapı|door} kilitli. {exhibit} {anahtar|key} arıyor.",
+          "en": ["The door is locked.", "The {exhibit.en} is looking for a key.", "The {exhibit.en} is looking for a key to the door."],
+          "obstacle": {
+            "en": "The door is locked!",
+            "tr": "Kapı kilitli!",
+            "solvedBy": ["magnet", "look", "jump"],
+            "successEn": "The door is open!",
+            "successTr": "Kapı açıldı!"
+          }
+        },
+        {
+          "emoji": "🎉",
+          "pose": "DANCE",
+          "tr": "{exhibit} yerine döndü. {Yaşasın|Hooray}!",
+          "en": ["It is back!", "The {exhibit.en} goes back to its place.", "The {exhibit.en} goes back to its place in the museum."]
+        }
+      ]
+    },
+    {
+      "id": "river_ducks",
+      "emoji": "{duck.emoji}",
+      "en": "The {duck.en} Family",
+      "tr": "{duck.tr} ailesi",
+      "reward": 30,
+      "vars": {
+        "duck": [
+          {"tr": "ördek", "en": "duck", "emoji": "🦆"},
+          {"tr": "kaz", "en": "goose", "emoji": "🪿"},
+          {"tr": "kuğu", "en": "swan", "emoji": "🦢"}
+        ],
+        "pond": [
+          {"tr": "nehir", "en": "river", "emoji": "🌊"},
+          {"tr": "göl", "en": "pond", "emoji": "🏞️"},
+          {"tr": "dere", "en": "stream", "emoji": "💧"}
+        ]
+      },
+      "scenes": [
+        {
+          "emoji": "{duck.emoji}",
+          "pose": "WAVE",
+          "tr": "{pond} kenarında bir {duck} ailesi var. {Yardım|Help} edelim!",
+          "en": ["Help the family!", "A {duck.en} family is by the {pond.en}.", "A {duck.en} family is resting by the {pond.en} today."]
+        },
+        {
+          "emoji": "{pond.emoji}",
+          "pose": "WALK",
+          "tr": "Bir yavru {duck} {pond} kenarında sıkıştı.",
+          "en": ["Baby is stuck!", "A baby {duck.en} is stuck.", "A baby {duck.en} is stuck by the {pond.en}."]
+        },
+        {
+          "emoji": "🌊",
+          "pose": "RUN",
+          "tr": "Su çok {hızlı|fast} akıyor. {duck} korkuyor.",
+          "en": ["The water is fast!", "The water is very fast!", "The water is fast, and the {duck.en} is scared."],
+          "obstacle": {
+            "en": "The river is fast!",
+            "tr": "Nehir çok hızlı!",
+            "solvedBy": ["jump", "shield", "fly"],
+            "successEn": "You crossed safely!",
+            "successTr": "Güvenle geçtin!"
+          }
+        },
+        {
+          "emoji": "🪵",
+          "pose": "POWER",
+          "tr": "Yüzen bir {kütük|log} var. {duck} üstüne atlayabilir mi?",
+          "en": ["Floating log!", "Can the {duck.en} jump on the log?", "Can the {duck.en} jump on the log to get across?"],
+          "obstacle": {
+            "en": "The log is far!",
+            "tr": "Kütük çok uzak!",
+            "solvedBy": ["run", "look", "wind"],
+            "successEn": "You reached the log!",
+            "successTr": "Kütüğe ulaştın!"
+          }
+        },
+        {
+          "emoji": "🎉",
+          "pose": "DANCE",
+          "tr": "{duck} ailesi {pond} kıyısında. {Yaşasın|Hooray}!",
+          "en": ["All safe!", "The {duck.en} family is safe.", "The {duck.en} family is safe by the {pond.en}."]
+        }
+      ]
+    },
+    {
+      "id": "garden_bees",
+      "emoji": "🐝",
+      "en": "Busy Bee Garden",
+      "tr": "Arılı Bahçe",
+      "reward": 35,
+      "vars": {
+        "flower": [
+          {"tr": "gül", "en": "rose", "emoji": "🌹"},
+          {"tr": "lale", "en": "tulip", "emoji": "🌷"},
+          {"tr": "papatya", "en": "daisy", "emoji": "🌼"}
+        ],
+        "friend": [
+          {"tr": "arı", "en": "bee", "emoji": "🐝"},
+          {"tr": "uğur böceği", "en": "ladybug", "emoji": "🐞"},
+          {"tr": "kelebek", "en": "butterfly", "emoji": "🦋"}
+        ]
+      },
+      "scenes": [
+        {
+          "emoji": "{flower.emoji}",
+          "pose": "WAVE",
+          "tr": "Bahçede bir {flower} soldu! {Yardım|Help} edelim.",
+          "en": ["Help the flower!", "A {flower.en} is sad in the garden.", "A {flower.en} is sad in the garden and needs water."]
+        },
+        {
+          "emoji": "🌱",
+          "pose": "WALK",
+          "tr": "{friend} çiçeğe {yardım|help} ediyor.",
+          "en": ["Friends come to help.", "The {friend.en} comes to the {flower.en}.", "The {friend.en} comes to help the {flower.en} now."]
+        },
+        {
+          "emoji": "🌬️",
+          "pose": "RUN",
+          "tr": "Rüzgâr çok {sert|strong}. {friend} zorlanıyor.",
+          "en": ["Strong wind!", "The wind is very strong.", "The wind is strong and the {friend.en} is tired."],
+          "obstacle": {
+            "en": "The wind is strong!",
+            "tr": "Rüzgâr çok sert!",
+            "solvedBy": ["shield", "wind", "fly"],
+            "successEn": "You flew through!",
+            "successTr": "Rüzgârı aşıp uçtun!"
+          }
+        },
+        {
+          "emoji": "{flower.emoji}",
+          "pose": "POWER",
+          "tr": "{flower} kurudu. Biraz {su|water} lazım.",
+          "en": ["Water, please!", "The {flower.en} needs some water.", "The {flower.en} is dry and needs some water."],
+          "obstacle": {
+            "en": "The hose is far!",
+            "tr": "Hortum uzakta!",
+            "solvedBy": ["run", "look", "magnet"],
+            "successEn": "The water is here!",
+            "successTr": "Su geldi!"
+          }
+        },
+        {
+          "emoji": "🎉",
+          "pose": "DANCE",
+          "tr": "{flower} açtı! {Yaşasın|Hooray}!",
+          "en": ["Flowers bloom!", "The {flower.en} is blooming again.", "The {flower.en} is blooming again in the sunny garden."]
+        }
+      ]
+    },
+    {
+      "id": "snowman_party",
+      "emoji": "⛄",
+      "en": "Snowman Party",
+      "tr": "Kardan Adam Partisi",
+      "reward": 40,
+      "vars": {
+        "guest": [
+          {"tr": "penguen", "en": "penguin", "emoji": "🐧"},
+          {"tr": "ayı", "en": "bear", "emoji": "🐻"},
+          {"tr": "tavşan", "en": "rabbit", "emoji": "🐰"}
+        ],
+        "gift": [
+          {"tr": "hediye", "en": "gift", "emoji": "🎁"},
+          {"tr": "kar topu", "en": "snowball", "emoji": "⚪"},
+          {"tr": "şapka", "en": "hat", "emoji": "🎩"}
+        ]
+      },
+      "scenes": [
+        {
+          "emoji": "⛄",
+          "pose": "WAVE",
+          "tr": "Kardan adam partisi var! {guest} partiye {davet|invite} edildi.",
+          "en": ["It is a party!", "The {guest.en} is invited to the party.", "The {guest.en} is invited to the snowman party today."]
+        },
+        {
+          "emoji": "{gift.emoji}",
+          "pose": "WALK",
+          "tr": "{gift} getiriyor. Yolda {kar|snow} çok.",
+          "en": ["Bring a gift!", "The {guest.en} brings a {gift.en}.", "The {guest.en} brings a {gift.en} through the deep snow."]
+        },
+        {
+          "emoji": "🌨️",
+          "pose": "RUN",
+          "tr": "Kar çok {derin|deep}. {guest} yürüyemiyor.",
+          "en": ["Deep snow!", "The deep snow stops the {guest.en}.", "The deep snow stops the {guest.en} from walking."],
+          "obstacle": {
+            "en": "The snow is deep!",
+            "tr": "Kar çok derin!",
+            "solvedBy": ["jump", "look", "fly"],
+            "successEn": "You jumped over the snow!",
+            "successTr": "Karın üstünden atladın!"
+          }
+        },
+        {
+          "emoji": "🧣",
+          "pose": "POWER",
+          "tr": "Rüzgâr {şapka|hat} uçurdu. {guest} {yakalayabilir|can catch} mi?",
+          "en": ["The wind!", "The wind blew the hat away.", "The strong wind blew the hat far away."],
+          "obstacle": {
+            "en": "The hat is far!",
+            "tr": "Şapka çok uzakta!",
+            "solvedBy": ["wind", "magnet", "run"],
+            "successEn": "You caught the hat!",
+            "successTr": "Şapkayı yakaladın!"
+          }
+        },
+        {
+          "emoji": "🎉",
+          "pose": "DANCE",
+          "tr": "{guest} ve kardan adam {dans|dance} ediyor. {Yaşasın|Hooray}!",
+          "en": ["Let's dance!", "The {guest.en} dances with the snowman.", "The {guest.en} dances with the snowman all night long."]
+        }
+      ]
+    }
+  ]
+}
