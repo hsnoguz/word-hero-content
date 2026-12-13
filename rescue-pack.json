@@ -1,0 +1,4850 @@
+{
+ "version": 1,
+ "stories": [
+  {
+   "id": "lab_cat_tree",
+   "emoji": "🐱",
+   "titleTr": "Ağaçtaki Kedi",
+   "titleEn": "The Cat in the Tree",
+   "headlineEn": "HERO SAVES A LITTLE CAT!",
+   "headlineTr": "Kahraman küçük bir kediyi kurtardı!",
+   "scenes": [
+    {
+     "tr": "Parkta yürürken bir ses duydun: Miyav! Küçük bir kedi ağacın tepesinde.",
+     "en": [
+      "A cat is up high.",
+      "A little cat is up in the tree.",
+      "A little cat is stuck up in a tall tree."
+     ],
+     "enTr": [
+      "Bir kedi yukarıda.",
+      "Küçük bir kedi ağacın yukarısında.",
+      "Küçük bir kedi uzun bir ağacın tepesinde sıkışmış."
+     ],
+     "emoji": "🐱",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Kedinin adı Pamuk. Sahibi Elif, ağacın altında çok endişeli bekliyor.",
+     "en": [
+      "The cat is named Pamuk.",
+      "Elif is sad under the tree.",
+      "Her cat, Pamuk, is up there, and Elif is worried."
+     ],
+     "enTr": [
+      "Kedinin adı Pamuk.",
+      "Elif ağacın altında üzgün.",
+      "Kedisi Pamuk orada, Elif ise endişeli."
+     ],
+     "emoji": "🐱",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Kedi çok yükseğe tırmandı ve ince bir dalda titriyor. Onu nasıl kurtaracaksın?",
+     "en": [
+      "The cat is high up.",
+      "The cat is on a high branch.",
+      "The cat is on a thin branch and it may fall down."
+     ],
+     "enTr": [
+      "Kedi yukarıda.",
+      "Kedi yüksek bir dalda.",
+      "Kedi ince bir dalda ve aşağı düşebilir."
+     ],
+     "emoji": "🌳",
+     "kind": "PARK",
+     "problem": "HIGH",
+     "successTr": "Kediyi yakaladın! Artık güvende."
+    },
+    {
+     "tr": "Pamuk Elif'in kollarına atladı. Elif sana gülümseyerek teşekkür etti.",
+     "en": [
+      "The cat is safe.",
+      "The cat is safe with Elif now.",
+      "The little cat jumps into Elif's arms and she smiles."
+     ],
+     "enTr": [
+      "Kedi güvende.",
+      "Kedi artık Elif'le güvende.",
+      "Küçük kedi Elif'in kollarına atlar ve Elif gülümser."
+     ],
+     "emoji": "🐱",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Parkta herkes mutlu. Sen de bir sonraki maceraya hazırsın, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the park now.",
+      "Everyone is happy, and the little cat is safe at home now."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Parkta herkes şimdi mutlu.",
+      "Herkes mutlu ve küçük kedi şimdi evinde güvende."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "lab_dog_river",
+   "emoji": "🐶",
+   "titleTr": "Nehrin Karşısındaki Köpek",
+   "titleEn": "The Puppy and the River",
+   "headlineEn": "HERO SAVES THE LITTLE PUPPY!",
+   "headlineTr": "Kahraman küçük köpeği kurtardı!",
+   "scenes": [
+    {
+     "tr": "Ormanda yürüyordun. Önünde geniş bir nehir var ve karşı tarafta küçük bir köpek ağlıyor.",
+     "en": [
+      "A puppy is sad.",
+      "A puppy is on the other side.",
+      "A small puppy is on the other side of a wide river."
+     ],
+     "enTr": [
+      "Bir köpek üzgün.",
+      "Bir köpek nehrin öbür tarafında.",
+      "Küçük bir köpek geniş bir nehrin öbür tarafında."
+     ],
+     "emoji": "🐶",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Köpeğin adı Karabaş. Sahibi Can, nehrin öbür yakasında onu çağırıyor.",
+     "en": [
+      "The puppy is named Karabaş.",
+      "Can is on the other side.",
+      "The puppy is named Karabaş, and his friend Can is calling him."
+     ],
+     "enTr": [
+      "Köpeğin adı Karabaş.",
+      "Can öbür tarafta.",
+      "Köpeğin adı Karabaş, arkadaşı Can da onu çağırıyor."
+     ],
+     "emoji": "🐶",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Nehir çok hızlı akıyor ve Karabaş suya düşmek üzere. Onu nasıl kurtaracaksın?",
+     "en": [
+      "The river is fast.",
+      "The river is very fast now.",
+      "The river is fast, and the puppy is in danger."
+     ],
+     "enTr": [
+      "Nehir hızlı.",
+      "Nehir şimdi çok hızlı akıyor.",
+      "Nehir hızlı akıyor ve köpek tehlikede."
+     ],
+     "emoji": "🌊",
+     "kind": "FOREST",
+     "problem": "WATER",
+     "successTr": "Köpeği kurtardın! Artık güvende."
+    },
+    {
+     "tr": "Karabaş sana sevinçle koştu. Can da çok mutlu oldu.",
+     "en": [
+      "The puppy is safe.",
+      "The puppy is safe with his friend Can.",
+      "The puppy runs to his friend, and Can is very happy."
+     ],
+     "enTr": [
+      "Köpek güvende.",
+      "Köpek arkadaşı Can ile güvende.",
+      "Köpek arkadaşına koşar ve Can çok mutlu olur."
+     ],
+     "emoji": "🐶",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman bugün çok huzurlu. Yeni bir maceraya hazır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy by the river now.",
+      "Everyone is happy, and the puppy is safe by the river now."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Herkes şimdi nehrin yanında mutlu.",
+      "Herkes mutlu ve köpek de şimdi nehrin yanında güvende."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "lab_bag_thief",
+   "emoji": "👜",
+   "titleTr": "Çanta Hırsızı",
+   "titleEn": "The Bag Thief",
+   "headlineEn": "HERO CATCHES THE BAG THIEF!",
+   "headlineTr": "Kahraman çanta hırsızını yakaladı!",
+   "scenes": [
+    {
+     "tr": "Şehir meydanında yaşlı bir teyze bağırıyor. Çantası çalındı!",
+     "en": [
+      "A lady lost her bag.",
+      "The old lady is calling for help now.",
+      "The old lady is very sad because her bag is gone."
+     ],
+     "enTr": [
+      "Bir teyze çantasını kaybetti.",
+      "Yaşlı teyze şimdi yardım istiyor.",
+      "Yaşlı teyze çok üzgün çünkü çantası yok."
+     ],
+     "emoji": "👜",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Çantayı alan hırsız hızla koşuyor. Teyze yardım için sana bakıyor.",
+     "en": [
+      "The thief runs fast.",
+      "The thief has the bag and runs away.",
+      "The thief has the old lady's bag and he runs very fast."
+     ],
+     "enTr": [
+      "Hırsız hızlı koşar.",
+      "Hırsız çantayı aldı ve kaçıyor.",
+      "Hırsız yaşlı teyzenin çantasını aldı ve çok hızlı koşuyor."
+     ],
+     "emoji": "👜",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Hırsız sokaklarda hızla koşuyor ve sen peşinden gidiyorsun. Hırsızı nasıl yakalayacaksın?",
+     "en": [
+      "The thief is running.",
+      "The thief is running fast down the street.",
+      "The thief is running fast, and you are chasing him now."
+     ],
+     "enTr": [
+      "Hırsız koşuyor.",
+      "Hırsız sokakta hızla koşuyor.",
+      "Hırsız hızla koşuyor ve sen onu kovalıyorsun."
+     ],
+     "emoji": "🦹",
+     "kind": "CITY",
+     "problem": "CHASE",
+     "successTr": "Hırsızı yakaladın! Çanta artık güvende."
+    },
+    {
+     "tr": "Çantayı teyzeye geri verdin. Teyze sevinçle sana gülümsedi.",
+     "en": [
+      "The bag is back.",
+      "The bag is back with the old lady.",
+      "The old lady smiles, and her bag is back in her hands."
+     ],
+     "enTr": [
+      "Çanta geri geldi.",
+      "Çanta yaşlı teyzeye geri döndü.",
+      "Yaşlı teyze gülümsüyor ve çantası yine elinde."
+     ],
+     "emoji": "👜",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Şehirde herkes mutlu. Teyze seni hep hatırlayacak, süper kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the city now.",
+      "Everyone is happy, and the old lady thanks you."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Şehirde herkes şimdi mutlu.",
+      "Herkes mutlu ve yaşlı teyze sana teşekkür ediyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_kite_roof",
+   "emoji": "🪁",
+   "titleTr": "Çatıdaki Uçurtma",
+   "titleEn": "The Kite on the Roof",
+   "headlineEn": "HERO SAVES ECE FROM THE ROOF!",
+   "headlineTr": "Kahraman Ece'yi çatıdan kurtardı!",
+   "scenes": [
+    {
+     "tr": "Ece uçurtmasını şehirde uçuruyordu. Rüzgar uçurtmayı bir evin çatısına fırlattı.",
+     "en": [
+      "Ece is flying a kite.",
+      "Ece is flying a kite in the city.",
+      "Ece flies her kite, but the wind pushes it onto a roof."
+     ],
+     "enTr": [
+      "Ece uçurtmasını uçuruyor.",
+      "Ece şehirde uçurtmasını uçuruyor.",
+      "Ece uçurtmasını uçuruyor ama rüzgar onu bir çatıya itiyor."
+     ],
+     "emoji": "🪁",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Ece uçurtmayı almak için çatıya çıktı. Şimdi aşağı inemiyor ve yardım bekliyor.",
+     "en": [
+      "Ece is on the roof.",
+      "Ece is on the roof and is stuck.",
+      "Ece is on the roof, and now she cannot come down."
+     ],
+     "enTr": [
+      "Ece çatıda.",
+      "Ece çatıda ve sıkışmış.",
+      "Ece çatıda ve şimdi aşağı inemiyor."
+     ],
+     "emoji": "🏠",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Ece çatının kenarında endişeli bekliyor. Onu nasıl kurtaracaksın?",
+     "en": [
+      "Ece is high up.",
+      "Ece is high up on the roof.",
+      "Ece is high up on the roof, and she needs your help."
+     ],
+     "enTr": [
+      "Ece yukarıda.",
+      "Ece çatının yukarısında.",
+      "Ece çatıda yükseklerde ve senin yardımına ihtiyacı var."
+     ],
+     "emoji": "🏠",
+     "kind": "CITY",
+     "problem": "HIGH",
+     "successTr": "Ece'yi indirdin! Artık güvende."
+    },
+    {
+     "tr": "Ece güvenle yere indi. Uçurtmasını kucaklayıp sana gülümsedi.",
+     "en": [
+      "Ece is down.",
+      "Ece is safe on the ground now.",
+      "Ece is safe on the ground, and she smiles at you."
+     ],
+     "enTr": [
+      "Ece yerde.",
+      "Ece şimdi yerde, güvende.",
+      "Ece yerde güvende ve sana gülümsüyor."
+     ],
+     "emoji": "🪁",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Şehirde herkes mutlu. Sen de yeni bir maceraya hazırsın, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the city now.",
+      "Everyone is happy, and Ece flies her kite again."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Şehirde herkes şimdi mutlu.",
+      "Herkes mutlu ve Ece uçurtmasını yeniden uçuruyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_bird_nest",
+   "emoji": "🐦",
+   "titleTr": "Düşen Yavru Kuş",
+   "titleEn": "The Fallen Baby Bird",
+   "headlineEn": "HERO HELPS THE LITTLE BIRD HOME!",
+   "headlineTr": "Kahraman küçük kuşu yuvasına kavuşturdu!",
+   "scenes": [
+    {
+     "tr": "Parkta küçük bir kuş yerde ötüyor. Adı Minnoş, yuvasından düşmüş.",
+     "en": [
+      "A bird is down.",
+      "A little bird named Minnoş is down.",
+      "A little bird named Minnoş is out of its nest."
+     ],
+     "enTr": [
+      "Bir kuş yerde.",
+      "Minnoş adında küçük bir kuş yerde.",
+      "Minnoş adında küçük bir kuş yuvasının dışında."
+     ],
+     "emoji": "🐦",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Minnoş'un yuvası yüksek bir dalda. Anne kuş endişeyle yukarıda ötüyor.",
+     "en": [
+      "The nest is high.",
+      "The nest is high in a tree.",
+      "The nest is high on a branch, and Mom is calling."
+     ],
+     "enTr": [
+      "Yuva yüksek.",
+      "Yuva ağacın yüksek bir dalında.",
+      "Yuva yüksek bir dalda ve anne kuş ötüyor."
+     ],
+     "emoji": "🪺",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Minnoş yerde ve yuvası çok yüksekte. Onu nasıl kurtaracaksın?",
+     "en": [
+      "Minnoş is on the ground.",
+      "Minnoş is on the ground now.",
+      "Minnoş is on the ground, and the nest is very high."
+     ],
+     "enTr": [
+      "Minnoş yerde.",
+      "Minnoş şimdi yerde.",
+      "Minnoş yerde ve yuva çok yüksekte."
+     ],
+     "emoji": "🌳",
+     "kind": "PARK",
+     "problem": "HIGH",
+     "successTr": "Minnoş'u yuvasına geri koydun! Artık güvende."
+    },
+    {
+     "tr": "Minnoş yuvasında annesinin yanında. Kanatlarını çırpıp sana ötüyor.",
+     "en": [
+      "Minnoş is home.",
+      "Minnoş is safe in the nest now.",
+      "Minnoş is safe in the nest, and he sings for you."
+     ],
+     "enTr": [
+      "Minnoş evinde.",
+      "Minnoş şimdi yuvada, güvende.",
+      "Minnoş yuvada güvende ve sana şarkı söylüyor."
+     ],
+     "emoji": "🐦",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Park bugün çok mutlu. Bir sonraki görev için hazır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the park now.",
+      "Everyone is happy, and the nest is full of song."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Parkta herkes şimdi mutlu.",
+      "Herkes mutlu ve yuva şarkılarla dolu."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_goat_cliff",
+   "emoji": "🐐",
+   "titleTr": "Dağdaki Keçi Yavrusu",
+   "titleEn": "The Baby Goat on the Cliff",
+   "headlineEn": "HERO SAVES THE BABY GOAT!",
+   "headlineTr": "Kahraman keçi yavrusunu kurtardı!",
+   "scenes": [
+    {
+     "tr": "Ormanda bir keçi melediğini duydun. Adı Zeytin ve kayalığa sıkışmış.",
+     "en": [
+      "A little goat is calling.",
+      "A little goat named Zeytin is calling.",
+      "A little goat named Zeytin is stuck on a cliff now."
+     ],
+     "enTr": [
+      "Küçük bir keçi sesleniyor.",
+      "Zeytin adında küçük bir keçi sesleniyor.",
+      "Zeytin adında küçük bir keçi şimdi kayalığa sıkışmış."
+     ],
+     "emoji": "🐐",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Zeytin'in annesi aşağıda. Zeytin ise dik bir kayanın üstünde bekliyor.",
+     "en": [
+      "The cliff is high.",
+      "Zeytin is on a high cliff.",
+      "Zeytin is on a high cliff, and her mom is below."
+     ],
+     "enTr": [
+      "Kaya yüksek.",
+      "Zeytin yüksek bir kayada.",
+      "Zeytin yüksek bir kayada ve annesi aşağıda."
+     ],
+     "emoji": "⛰️",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Zeytin dağın kenarında sıkışmış. Onu nasıl kurtaracaksın?",
+     "en": [
+      "Zeytin is stuck.",
+      "Zeytin is stuck on a high cliff.",
+      "Zeytin is stuck on a high cliff, and she cannot move."
+     ],
+     "enTr": [
+      "Zeytin sıkışmış.",
+      "Zeytin yüksek bir kayada sıkışmış.",
+      "Zeytin yüksek bir kayada sıkışmış ve hareket edemiyor."
+     ],
+     "emoji": "⛰️",
+     "kind": "FOREST",
+     "problem": "HIGH",
+     "successTr": "Zeytin'i kurtardın! Artık güvende."
+    },
+    {
+     "tr": "Zeytin annesinin yanına koştu. Sana minnetle bakıyor.",
+     "en": [
+      "Zeytin is safe.",
+      "Zeytin is safe with her mom now.",
+      "Zeytin runs to her mom, and she is safe now."
+     ],
+     "enTr": [
+      "Zeytin güvende.",
+      "Zeytin şimdi annesiyle güvende.",
+      "Zeytin annesinin yanına koşuyor ve artık güvende."
+     ],
+     "emoji": "🐐",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Dağlar bugün çok huzurlu. Keşfe hazır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy on the mountain now.",
+      "Everyone is happy, and the goats jump on the hill."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Dağda herkes şimdi mutlu.",
+      "Herkes mutlu ve keçiler tepede zıplıyor."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_ferris_wheel",
+   "emoji": "🎡",
+   "titleTr": "Dönme Dolapta Selin",
+   "titleEn": "Selin on the Ferris Wheel",
+   "headlineEn": "HERO SAVES SELIN FROM THE HIGH WHEEL!",
+   "headlineTr": "Kahraman Selin'i dönme dolaptan kurtardı!",
+   "scenes": [
+    {
+     "tr": "Lunaparkta dönme dolabı izliyordun. Selin adında bir kız en tepede.",
+     "en": [
+      "A girl is on top.",
+      "A girl named Selin is on the wheel.",
+      "Selin is a girl on the Ferris wheel at the fair."
+     ],
+     "enTr": [
+      "Bir kız en üstte.",
+      "Selin adında bir kız dolapta.",
+      "Selin lunaparktaki dönme dolapta bir kız."
+     ],
+     "emoji": "🎡",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Dönme dolap aniden durdu. Selin en tepede kaldı ve biraz endişeli.",
+     "en": [
+      "The wheel stops.",
+      "The big wheel stops now.",
+      "The big wheel stands still, and Selin is at the top."
+     ],
+     "enTr": [
+      "Dolap duruyor.",
+      "Dev dolap şimdi duruyor.",
+      "Dev dolap hareketsiz, Selin en tepede."
+     ],
+     "emoji": "🎡",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Selin en tepede çok yüksek. Onu nasıl kurtaracaksın?",
+     "en": [
+      "Selin is high up.",
+      "Selin is high up on the wheel.",
+      "Selin is high up on the wheel, and it is not moving."
+     ],
+     "enTr": [
+      "Selin yukarıda.",
+      "Selin dönme dolapta yukarıda.",
+      "Selin dönme dolapta çok yukarıda ve dolap hareket etmiyor."
+     ],
+     "emoji": "🎡",
+     "kind": "CITY",
+     "problem": "HIGH",
+     "successTr": "Selin'i indirdin! Artık güvende."
+    },
+    {
+     "tr": "Selin güvenle yere indi. Sana alkış tutarak gülümsedi.",
+     "en": [
+      "Selin is down.",
+      "Selin is safe on the ground now.",
+      "Selin is safe on the ground, and she claps for you."
+     ],
+     "enTr": [
+      "Selin yerde.",
+      "Selin şimdi yerde, güvende.",
+      "Selin yerde güvende ve senin için alkış tutuyor."
+     ],
+     "emoji": "🎡",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Lunapark yine neşeli. Hadi yeni bir eğlenceye hazır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy at the fair now.",
+      "Everyone is happy, and the wheel turns again."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Lunaparkta herkes şimdi mutlu.",
+      "Herkes mutlu ve dönme dolap yeniden dönüyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_balloon_child",
+   "emoji": "🎈",
+   "titleTr": "Direğe Takılan Balon",
+   "titleEn": "The Balloon on the Pole",
+   "headlineEn": "HERO FREES THE BLUE BALLOON!",
+   "headlineTr": "Kahraman mavi balonu direkten kurtardı!",
+   "scenes": [
+    {
+     "tr": "Parkta Kerem adında bir çocuk var. Mavi balonunun adı Bulut, uçup gitti!",
+     "en": [
+      "A boy is upset.",
+      "A boy named Kerem has a balloon.",
+      "Kerem has a blue balloon named Bulut, and it is flying away."
+     ],
+     "enTr": [
+      "Bir çocuk üzgün.",
+      "Kerem adında bir çocuğun balonu var.",
+      "Kerem'in Bulut adında mavi bir balonu var ve uçup gidiyor."
+     ],
+     "emoji": "🎈",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Bulut yüksek bir direğe takıldı. Kerem ona ellerini sallıyor.",
+     "en": [
+      "The balloon is stuck.",
+      "The balloon is stuck on a pole.",
+      "The balloon is stuck on a tall pole in the park."
+     ],
+     "enTr": [
+      "Balon takılmış.",
+      "Balon bir direğe takılmış.",
+      "Balon parkta uzun bir direğe takılmış."
+     ],
+     "emoji": "🎈",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Bulut direğin en tepesinde sallanıyor. Onu nasıl kurtaracaksın?",
+     "en": [
+      "Bulut is high up.",
+      "Bulut is high up on the pole.",
+      "Bulut is high up on the pole, and it is swaying."
+     ],
+     "enTr": [
+      "Bulut yukarıda.",
+      "Bulut direğin tepesinde.",
+      "Bulut direğin tepesinde ve rüzgarla sallanıyor."
+     ],
+     "emoji": "🌳",
+     "kind": "PARK",
+     "problem": "HIGH",
+     "successTr": "Balonu kurtardın! Bulut artık güvende."
+    },
+    {
+     "tr": "Bulut yere indi. Kerem balonunu kucaklayıp sana teşekkür ediyor.",
+     "en": [
+      "Bulut is back.",
+      "Bulut is back with Kerem now.",
+      "Bulut is back with Kerem, and Kerem says thank you."
+     ],
+     "enTr": [
+      "Bulut geri döndü.",
+      "Bulut şimdi Kerem'in yanında.",
+      "Bulut Kerem'in yanına döndü ve Kerem sana teşekkür ediyor."
+     ],
+     "emoji": "🎈",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Parkta yine neşe var. Bir sonraki kurtarmaya hazır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the park now.",
+      "Everyone is happy, and Bulut floats in the sky again."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Parkta herkes şimdi mutlu.",
+      "Herkes mutlu ve Bulut gökyüzünde yeniden süzülüyor."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_window_kitten",
+   "emoji": "🐈",
+   "titleTr": "Pencerede Yavru Kedi",
+   "titleEn": "The Kitten at the Window",
+   "headlineEn": "HERO RESCUES LIMON THE KITTEN!",
+   "headlineTr": "Kahraman Limon adlı yavru kediyi kurtardı!",
+   "scenes": [
+    {
+     "tr": "Şehirde yürürken bir apartmanın pervazında yavru bir kedi gördün. Adı Limon.",
+     "en": [
+      "A kitten is up high.",
+      "A little kitten named Limon is here.",
+      "A little kitten named Limon sits on a window ledge."
+     ],
+     "enTr": [
+      "Yavru bir kedi yukarıda.",
+      "Limon adında küçük bir yavru kedi burada.",
+      "Limon adında küçük bir yavru kedi pencere pervazında oturuyor."
+     ],
+     "emoji": "🐈",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Limon pervazın kenarına tutunuyor. Sana ince bir sesle miyavlıyor.",
+     "en": [
+      "The kitten is small.",
+      "The kitten holds the window ledge.",
+      "The kitten holds the window ledge and she meows at you."
+     ],
+     "enTr": [
+      "Yavru kedi küçük.",
+      "Yavru kedi pencere pervazına tutunuyor.",
+      "Yavru kedi pencere pervazına tutunuyor ve sana miyavlıyor."
+     ],
+     "emoji": "🐈",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Limon çok yükseklerde ve tutunmakta zorlanıyor. Onu nasıl kurtaracaksın?",
+     "en": [
+      "Limon is high up.",
+      "Limon is high up on the building.",
+      "Limon is high up on the building, and holding on is hard."
+     ],
+     "enTr": [
+      "Limon yukarıda.",
+      "Limon binanın yukarısında.",
+      "Limon binanın çok yukarısında ve tutunmakta zorlanıyor."
+     ],
+     "emoji": "🏠",
+     "kind": "CITY",
+     "problem": "HIGH",
+     "successTr": "Limon'u kucakladın! Artık güvende."
+    },
+    {
+     "tr": "Limon sana sokuluyor ve mutlu mutlu mırlıyor.",
+     "en": [
+      "Limon is safe.",
+      "Limon is safe in your arms now.",
+      "Limon is safe in your arms, and she purrs happily."
+     ],
+     "enTr": [
+      "Limon güvende.",
+      "Limon şimdi senin kollarında güvende.",
+      "Limon senin kollarında güvende ve mutlulukla mırlıyor."
+     ],
+     "emoji": "🐈",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Şehir bugün çok neşeli. Sıradaki görev için hazır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the city now.",
+      "Everyone is happy, and Limon purrs on the sofa."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Şehirde herkes şimdi mutlu.",
+      "Herkes mutlu ve Limon koltukta mırlıyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_sinking_ship",
+   "emoji": "🚢",
+   "titleTr": "Batmak Üzere Olan Gemi",
+   "titleEn": "The Sinking Ship",
+   "headlineEn": "HERO SAVES THE CAPTAIN AT SEA!",
+   "headlineTr": "Kahraman kaptanı denizden kurtardı!",
+   "scenes": [
+    {
+     "tr": "Limanda küçük bir gemi var. Kaptanın adı Hüseyin.",
+     "en": [
+      "A small ship is here.",
+      "Captain Hüseyin has a small ship.",
+      "Captain Hüseyin has a small ship in the harbor."
+     ],
+     "enTr": [
+      "Küçük bir gemi burada.",
+      "Kaptan Hüseyin'in küçük bir gemisi var.",
+      "Kaptan Hüseyin'in limanda küçük bir gemisi var."
+     ],
+     "emoji": "🚢",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Gemi yavaş yavaş suya gömülüyor. Güvertede kaptan Hüseyin el sallıyor.",
+     "en": [
+      "The ship is sinking.",
+      "The ship is sinking slowly now.",
+      "The ship is sinking slowly, and the captain waves for help."
+     ],
+     "enTr": [
+      "Gemi batıyor.",
+      "Gemi yavaş yavaş batıyor.",
+      "Gemi yavaş yavaş batıyor ve kaptan yardım için el sallıyor."
+     ],
+     "emoji": "🚢",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Gemi denizde batıyor ve kaptan Hüseyin yardım istiyor. Onu nasıl kurtaracaksın?",
+     "en": [
+      "The captain needs help.",
+      "The ship is sinking in the sea.",
+      "The ship is sinking, and the captain is in danger."
+     ],
+     "enTr": [
+      "Kaptan yardım istiyor.",
+      "Gemi denizde batıyor.",
+      "Gemi batıyor ve kaptan tehlikede."
+     ],
+     "emoji": "🌊",
+     "kind": "CITY",
+     "problem": "WATER",
+     "successTr": "Kaptanı kurtardın! Artık güvende."
+    },
+    {
+     "tr": "Kaptan Hüseyin karaya çıktı. Sana el sallayıp teşekkür etti.",
+     "en": [
+      "The captain is safe.",
+      "The captain is safe on the shore now.",
+      "The captain is safe on the shore, and he waves at you."
+     ],
+     "enTr": [
+      "Kaptan güvende.",
+      "Kaptan şimdi kıyıda, güvende.",
+      "Kaptan kıyıda güvende ve sana el sallıyor."
+     ],
+     "emoji": "⚓",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Liman bugün sakin. Gemiler yeniden yola çıkmaya hazır, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy at the port now.",
+      "Everyone is happy, and the boats sail on the sea."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Limanda herkes şimdi mutlu.",
+      "Herkes mutlu ve tekneler denizde yelken açıyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_duck_lake",
+   "emoji": "🦆",
+   "titleTr": "Gölde Mahsur Ördekler",
+   "titleEn": "The Ducklings on the Lake",
+   "headlineEn": "HERO SAVES THE LITTLE DUCKS!",
+   "headlineTr": "Kahraman küçük ördek yavrularını kurtardı!",
+   "scenes": [
+    {
+     "tr": "Parkta bir göl var. Ortasında Pıtır adında üç yavru ördek vaklıyor.",
+     "en": [
+      "Ducklings are on the lake.",
+      "Little ducklings are on the lake with Pıtır.",
+      "Pıtır and two friends are in the middle of the lake."
+     ],
+     "enTr": [
+      "Yavru ördekler gölde.",
+      "Pıtır ile küçük yavru ördekler gölde.",
+      "Pıtır ve iki arkadaşı gölün tam ortasında."
+     ],
+     "emoji": "🦆",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Göl çok soğuk ve buzlu. Yavrular ortada kalmış, kıyıya çıkamıyor.",
+     "en": [
+      "The lake is cold.",
+      "The lake is cold and icy now.",
+      "The lake is cold and icy, and the ducklings cannot get out."
+     ],
+     "enTr": [
+      "Göl soğuk.",
+      "Göl şimdi soğuk ve buzlu.",
+      "Göl soğuk ve buzlu, yavrular çıkamıyor."
+     ],
+     "emoji": "🦆",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Yavrular suda yüzmekte zorlanıyor. Onları nasıl kurtaracaksın?",
+     "en": [
+      "The ducklings are cold.",
+      "The ducklings are cold in the water.",
+      "The ducklings are cold in the water, and they are tired."
+     ],
+     "enTr": [
+      "Yavrular üşüyor.",
+      "Yavrular suda üşüyor.",
+      "Yavrular suda üşüyor ve çok yorgunlar."
+     ],
+     "emoji": "🌊",
+     "kind": "PARK",
+     "problem": "WATER",
+     "successTr": "Yavruları kurtardın! Artık güvende."
+    },
+    {
+     "tr": "Yavrular kıyıya yüzdü. Annesi onları kanatlarıyla sarıyor.",
+     "en": [
+      "The ducklings are safe.",
+      "The ducklings are safe with their mom now.",
+      "The ducklings swim to the shore, and their mom hugs them."
+     ],
+     "enTr": [
+      "Yavrular güvende.",
+      "Yavrular şimdi annesiyle güvende.",
+      "Yavrular kıyıya yüzüyor ve annesi onlara sarılıyor."
+     ],
+     "emoji": "🦆",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Göl bugün çok sakin. Ördekler kanat çırpıyor, sen de hazır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy by the lake now.",
+      "Everyone is happy, and the ducks splash in the lake."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Gölün kenarında herkes şimdi mutlu.",
+      "Herkes mutlu ve ördekler gölde su sıçratıyor."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_fisher_storm",
+   "emoji": "⛵",
+   "titleTr": "Fırtınadaki Balıkçı",
+   "titleEn": "The Fisherman in the Storm",
+   "headlineEn": "HERO SAVES THE FISHERMAN AT NIGHT!",
+   "headlineTr": "Kahraman gece fırtınada balıkçıyı kurtardı!",
+   "scenes": [
+    {
+     "tr": "Gece olmuş ve deniz çok dalgalı. Balıkçı Remzi'nin teknesi denizde kaldı.",
+     "en": [
+      "It is dark at night.",
+      "Fisher Remzi is at sea tonight.",
+      "Fisher Remzi is on his boat, and the sea is very rough."
+     ],
+     "enTr": [
+      "Gece karanlık.",
+      "Balıkçı Remzi bu gece denizde.",
+      "Balıkçı Remzi teknesinde ve deniz çok dalgalı."
+     ],
+     "emoji": "🌙",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Rüzgar çok sert esiyor. Remzi'nin teknesi dalgaların arasında sallanıyor.",
+     "en": [
+      "The wind is strong.",
+      "The wind is very strong tonight.",
+      "The wind is very strong, and the boat is shaking."
+     ],
+     "enTr": [
+      "Rüzgar güçlü.",
+      "Rüzgar bu gece çok güçlü.",
+      "Rüzgar çok güçlü ve tekne sallanıyor."
+     ],
+     "emoji": "⛵",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Remzi dalgalar arasında yardım bekliyor. Onu nasıl kurtaracaksın?",
+     "en": [
+      "Remzi needs help.",
+      "Remzi is in a boat in the waves.",
+      "Remzi is in a small boat, and the waves are big."
+     ],
+     "enTr": [
+      "Remzi yardım istiyor.",
+      "Remzi dalgalar arasında bir teknede.",
+      "Remzi küçük bir teknede ve dalgalar çok büyük."
+     ],
+     "emoji": "🌊",
+     "kind": "NIGHT",
+     "problem": "WATER",
+     "successTr": "Remzi'yi kurtardın! Artık güvende."
+    },
+    {
+     "tr": "Remzi kıyıya döndü. Sana sıcak bir çay ikram etmek istiyor.",
+     "en": [
+      "Remzi is safe.",
+      "Remzi is safe on the shore now.",
+      "Remzi is safe on the shore, and he offers you tea."
+     ],
+     "enTr": [
+      "Remzi güvende.",
+      "Remzi şimdi kıyıda, güvende.",
+      "Remzi kıyıda güvende ve sana çay ikram ediyor."
+     ],
+     "emoji": "⚓",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Gece bitti, deniz sakinleşti. Güneş doğarken herkes gülümsüyor.",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy at dawn now.",
+      "Everyone is happy, and the sun rises over the sea."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Şafakta herkes şimdi mutlu.",
+      "Herkes mutlu ve güneş denizin üstünde doğuyor."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_island_kids",
+   "emoji": "🌴",
+   "titleTr": "Ormandaki Ada",
+   "titleEn": "The Kids on the Island",
+   "headlineEn": "HERO SAVES TWO KIDS ON AN ISLAND!",
+   "headlineTr": "Kahraman adada mahsur kalan iki çocuğu kurtardı!",
+   "scenes": [
+    {
+     "tr": "Ormanın içindeki nehirde küçük bir ada var. Orada Defne ve Efe mahsur kaldı.",
+     "en": [
+      "Two kids are stuck.",
+      "Two kids named Defne and Efe are here.",
+      "Defne and Efe are two kids on a small island."
+     ],
+     "enTr": [
+      "İki çocuk mahsur kalmış.",
+      "Defne ve Efe adında iki çocuk burada.",
+      "Defne ve Efe küçük bir adada iki çocuk."
+     ],
+     "emoji": "🌴",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Ada küçük ve su etrafta yükseliyor. Çocuklar el sallayarak yardım istiyor.",
+     "en": [
+      "The island is small.",
+      "The island is small and wet now.",
+      "The island is small, and the water is rising all around."
+     ],
+     "enTr": [
+      "Ada küçük.",
+      "Ada küçük ve şimdi ıslak.",
+      "Ada küçük ve su her yanda yükseliyor."
+     ],
+     "emoji": "🌴",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Su adanın etrafında yükseliyor. Onları nasıl kurtaracaksın?",
+     "en": [
+      "The children are stuck.",
+      "The children are stuck on the island.",
+      "The children are stuck on the island, and the water is rising."
+     ],
+     "enTr": [
+      "Çocuklar mahsur.",
+      "Çocuklar adada mahsur.",
+      "Çocuklar adada mahsur ve su yükseliyor."
+     ],
+     "emoji": "🌊",
+     "kind": "FOREST",
+     "problem": "WATER",
+     "successTr": "İki çocuğu kurtardın! Artık güvende."
+    },
+    {
+     "tr": "Defne ve Efe kıyıya çıktı. Sana sarılarak teşekkür ediyorlar.",
+     "en": [
+      "The kids are safe.",
+      "The kids are safe on the shore now.",
+      "The kids are safe on the shore, and they hug you."
+     ],
+     "enTr": [
+      "Çocuklar güvende.",
+      "Çocuklar şimdi kıyıda, güvende.",
+      "Çocuklar kıyıda güvende ve sana sarılıyorlar."
+     ],
+     "emoji": "🧒",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman ve nehir bugün çok güzel. Defne ile Efe sana el sallıyor.",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy by the river now.",
+      "Everyone is happy, and the kids wave from the shore."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Nehrin kenarında herkes şimdi mutlu.",
+      "Herkes mutlu ve çocuklar kıyıdan el sallıyor."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_ball_river",
+   "emoji": "⚽",
+   "titleTr": "Nehre Kaçan Top",
+   "titleEn": "The Ball in the River",
+   "headlineEn": "HERO SAVES TONTON THE BALL!",
+   "headlineTr": "Kahraman Tonton adlı topu nehirden kurtardı!",
+   "scenes": [
+    {
+     "tr": "Parkta Umut ve topu Tonton var. Tonton nehre kaçtı!",
+     "en": [
+      "A ball is floating.",
+      "Umut has a ball named Tonton.",
+      "Umut's ball Tonton is rolling into the river now."
+     ],
+     "enTr": [
+      "Bir top yüzüyor.",
+      "Umut'un Tonton adında bir topu var.",
+      "Umut'un topu Tonton şimdi nehre doğru yuvarlanıyor."
+     ],
+     "emoji": "⚽",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Umut kıyıda ağlamaklı. Tonton akıntıyla hızla uzaklaşıyor.",
+     "en": [
+      "Umut is sad.",
+      "Umut is sad on the riverbank now.",
+      "Umut is sad on the riverbank, and the ball floats away."
+     ],
+     "enTr": [
+      "Umut üzgün.",
+      "Umut şimdi nehir kenarında üzgün.",
+      "Umut nehir kenarında üzgün ve top uzaklaşıyor."
+     ],
+     "emoji": "⚽",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Tonton akıntıda sürükleniyor ve Umut yardım bekliyor. Onu nasıl kurtaracaksın?",
+     "en": [
+      "Tonton is drifting.",
+      "Tonton is drifting away in the river.",
+      "Tonton is drifting away in the river, and Umut is waiting."
+     ],
+     "enTr": [
+      "Tonton sürükleniyor.",
+      "Tonton nehirde uzaklaşıyor.",
+      "Tonton nehirde uzaklaşıyor ve Umut bekliyor."
+     ],
+     "emoji": "🌊",
+     "kind": "PARK",
+     "problem": "WATER",
+     "successTr": "Tonton'u kurtardın! Artık güvende."
+    },
+    {
+     "tr": "Tonton çimenlere ulaştı. Umut topunu kucaklayıp sana gülümsedi.",
+     "en": [
+      "Tonton is safe.",
+      "Tonton is safe on the grass now.",
+      "Tonton is safe on the grass, and Umut hugs it."
+     ],
+     "enTr": [
+      "Tonton güvende.",
+      "Tonton şimdi çimenlerde güvende.",
+      "Tonton çimenlerde güvende ve Umut ona sarılıyor."
+     ],
+     "emoji": "⚽",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Park bugün neşeli. Umut ve Tonton yeniden oynuyor, sen de katılır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the park now.",
+      "Everyone is happy, and Umut plays with Tonton again."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Parkta herkes şimdi mutlu.",
+      "Herkes mutlu ve Umut Tonton ile yeniden oynuyor."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_flood_village",
+   "emoji": "🏠",
+   "titleTr": "Sular Basan Sokak",
+   "titleEn": "The Flooded Street",
+   "headlineEn": "HERO SAVES THE FAMILY FROM THE FLOOD!",
+   "headlineTr": "Kahraman sel sularından bir aileyi kurtardı!",
+   "scenes": [
+    {
+     "tr": "Yağmurdan sonra sokak sular altında kaldı. Nazlı ve ailesi evin çatısında bekliyor.",
+     "en": [
+      "The street is flooded.",
+      "Nazlı and her family are in the city.",
+      "Nazlı and her family wait on the roof of their house."
+     ],
+     "enTr": [
+      "Sokak sular altında.",
+      "Nazlı ve ailesi şehirde.",
+      "Nazlı ve ailesi evlerinin çatısında bekliyor."
+     ],
+     "emoji": "🏠",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Sokakta su hâlâ yükseliyor. Nazlı'nın ailesi çatıda, çok endişeli.",
+     "en": [
+      "The water is rising.",
+      "The water is rising on the street.",
+      "The water is rising on the street, and the family is worried."
+     ],
+     "enTr": [
+      "Su yükseliyor.",
+      "Sokakta su yükseliyor.",
+      "Sokakta su yükseliyor ve aile endişeli."
+     ],
+     "emoji": "🌊",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Nazlı ve ailesi hâlâ çatıda. Onları nasıl kurtaracaksın?",
+     "en": [
+      "The family needs help.",
+      "The family is on the roof now.",
+      "The family is on the roof, and the water is very high."
+     ],
+     "enTr": [
+      "Aile yardım istiyor.",
+      "Aile şimdi çatıda.",
+      "Aile çatıda ve su çok yüksek."
+     ],
+     "emoji": "🌊",
+     "kind": "CITY",
+     "problem": "WATER",
+     "successTr": "Nazlı ve ailesini kurtardın! Artık güvende."
+    },
+    {
+     "tr": "Nazlı ailesiyle birlikte güvenli bir yere geçti. Sana sarılıp gülüyor.",
+     "en": [
+      "The family is safe.",
+      "The family is safe on dry land now.",
+      "The family is safe on dry land, and Nazlı smiles at you."
+     ],
+     "enTr": [
+      "Aile güvende.",
+      "Aile şimdi kuru bir yerde, güvende.",
+      "Aile kuru bir yerde güvende ve Nazlı sana gülümsüyor."
+     ],
+     "emoji": "🏠",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Sokak yavaş yavaş kuruyor. Herkes sana minnettar, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy on the street now.",
+      "Everyone is happy, and the street is drying in the sun."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Sokakta herkes şimdi mutlu.",
+      "Herkes mutlu ve sokak güneşte kuruyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_bike_thief",
+   "emoji": "🚲",
+   "titleTr": "Çalınan Bisiklet",
+   "titleEn": "The Stolen Bike",
+   "headlineEn": "HERO CATCHES THE BIKE THIEF!",
+   "headlineTr": "Kahraman bisiklet hırsızını yakaladı!",
+   "scenes": [
+    {
+     "tr": "Sen şehirde yürürken küçük Deniz'i gördün. Deniz'in mavi bisikleti kapının önünde duruyordu.",
+     "en": [
+      "A bike is outside.",
+      "Deniz has a blue bike outside.",
+      "Deniz is a boy, and his new bike is by the door."
+     ],
+     "enTr": [
+      "Bir bisiklet dışarıda.",
+      "Deniz'in mavi bisikleti dışarıda.",
+      "Deniz bir çocuk ve yeni bisikleti kapının önünde."
+     ],
+     "emoji": "🚲",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Deniz kapıdan içeri girdi. Bu sırada bir hırsız bisikleti alıp kaçtı!",
+     "en": [
+      "The bike is gone!",
+      "A thief took the blue bike and ran.",
+      "A thief takes Deniz's blue bike and runs away fast."
+     ],
+     "enTr": [
+      "Bisiklet gitti!",
+      "Bir hırsız mavi bisikleti aldı ve koştu.",
+      "Bir hırsız Deniz'in mavi bisikletini alıp hızla kaçıyor."
+     ],
+     "emoji": "🚲",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Hırsız bisikletle sokaklarda hızla uzaklaşıyor. Hırsızı nasıl yakalayacaksın?",
+     "en": [
+      "The thief is running.",
+      "The thief is riding the blue bike fast.",
+      "The thief is riding the blue bike fast down the street now."
+     ],
+     "enTr": [
+      "Hırsız koşuyor.",
+      "Hırsız mavi bisikletle hızla gidiyor.",
+      "Hırsız mavi bisikletle sokakta hızla gidiyor şimdi."
+     ],
+     "emoji": "🦹",
+     "kind": "CITY",
+     "problem": "CHASE",
+     "successTr": "Hırsızı yakaladın! Bisiklet Deniz'e geri döndü."
+    },
+    {
+     "tr": "Deniz bisikletine kavuştu. Sana sarılıp teşekkür etti.",
+     "en": [
+      "The bike is back.",
+      "Deniz has his blue bike back now.",
+      "Deniz smiles and gets his blue bike back from you."
+     ],
+     "enTr": [
+      "Bisiklet geri geldi.",
+      "Deniz mavi bisikletine tekrar kavuştu şimdi.",
+      "Deniz gülümsüyor ve mavi bisikletini senden geri alıyor."
+     ],
+     "emoji": "🚲",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Şehirde herkes mutlu. Sen yeni bir maceraya hazır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the city now.",
+      "Everyone is happy, and Deniz rides his bike with a big smile."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Şehirde herkes şimdi mutlu.",
+      "Herkes mutlu ve Deniz koca bir gülümsemeyle bisikletine biniyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_runaway_bus",
+   "emoji": "🚌",
+   "titleTr": "Kayan Otobüs",
+   "titleEn": "The Runaway Bus",
+   "headlineEn": "HERO STOPS THE RUNAWAY BUS!",
+   "headlineTr": "Kahraman kaçan otobüsü durdurdu!",
+   "scenes": [
+    {
+     "tr": "Sen yokuşta yürürken şoför Ahmet Amca otobüsünü durdurdu. Kutusunu almak için indi.",
+     "en": [
+      "A bus is up there.",
+      "The driver got out of the bus.",
+      "Driver Ahmet gets out of the bus on the hill now."
+     ],
+     "enTr": [
+      "Bir otobüs orada.",
+      "Şoför otobüsten indi.",
+      "Şoför Ahmet yokuşun üstündeki otobüsten iniyor."
+     ],
+     "emoji": "🚌",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Ahmet Amca yukarıda bir kutu alırken otobüs yavaşça geri kaymaya başladı!",
+     "en": [
+      "The bus rolls now.",
+      "The empty bus is rolling down.",
+      "The empty bus starts to roll down the hill fast now."
+     ],
+     "enTr": [
+      "Otobüs şimdi kayıyor.",
+      "Boş otobüs yokuştan aşağı kayıyor.",
+      "Boş otobüs yokuştan hızla aşağı kaymaya başlıyor."
+     ],
+     "emoji": "🚌",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Otobüsün içi boş ama frenleri tutmuyor. Onu nasıl durduracaksın?",
+     "en": [
+      "The bus is going fast.",
+      "The bus is rolling fast down the hill.",
+      "The bus is rolling fast down the hill, and it is empty."
+     ],
+     "enTr": [
+      "Otobüs hızla gidiyor.",
+      "Otobüs yokuştan hızla aşağı kayıyor.",
+      "Otobüs yokuştan hızla aşağı kayıyor ve içi boş."
+     ],
+     "emoji": "🚌",
+     "kind": "CITY",
+     "problem": "CHASE",
+     "successTr": "Otobüsü durdurdun! Kimse zarar görmedi."
+    },
+    {
+     "tr": "Ahmet Amca geri koştu. Sana gülümseyerek teşekkür etti.",
+     "en": [
+      "The bus is stopped.",
+      "The bus is safe, and everyone is calm.",
+      "Ahmet Amca runs back and thanks you for stopping the bus."
+     ],
+     "enTr": [
+      "Otobüs durdu.",
+      "Otobüs güvende ve herkes sakin.",
+      "Ahmet Amca geri koşuyor ve otobüsü durdurduğun için sana teşekkür ediyor."
+     ],
+     "emoji": "🚌",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Yokuş artık sakin. Bir sonraki maceranı bekliyoruz, kahraman!",
+     "en": [
+      "The bus is safe.",
+      "The hill is quiet and everyone is happy.",
+      "Everyone is happy, and the city is calm and safe again."
+     ],
+     "enTr": [
+      "Otobüs güvende.",
+      "Yokuş sakin ve herkes mutlu.",
+      "Herkes mutlu ve şehir yeniden sakin ve güvende."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_cake_thief",
+   "emoji": "🎂",
+   "titleTr": "Kaçan Pasta",
+   "titleEn": "The Stolen Cake",
+   "headlineEn": "HERO CATCHES THE CAKE THIEF!",
+   "headlineTr": "Kahraman pasta hırsızını yakaladı!",
+   "scenes": [
+    {
+     "tr": "Sen pastanenin önünden geçerken pastacı Fatma Hanım'ı gördün. Selin'in doğum günü pastasını hazırlıyordu.",
+     "en": [
+      "A cake is ready.",
+      "A birthday cake is in the shop window.",
+      "Fatma is making a big birthday cake for Selin now."
+     ],
+     "enTr": [
+      "Bir pasta hazır.",
+      "Pastanenin vitrininde bir doğum günü pastası var.",
+      "Fatma Hanım Selin için büyük bir doğum günü pastası yapıyor şimdi."
+     ],
+     "emoji": "🎂",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Fatma Hanım pastayı tezgâhta bıraktı ve arka odaya gitti. Bu sırada bir hırsız pastayı kaptı!",
+     "en": [
+      "The cake is gone!",
+      "A thief grabs the birthday cake and runs.",
+      "A thief grabs the birthday cake and runs out of the shop."
+     ],
+     "enTr": [
+      "Pasta gitti!",
+      "Bir hırsız doğum günü pastasını kapıp koşuyor.",
+      "Bir hırsız doğum günü pastasını kapıp dükkândan dışarı koşuyor."
+     ],
+     "emoji": "🎂",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Hırsız pastayı kucaklamış, sokakta hızla koşuyor. Hırsızı nasıl yakalayacaksın?",
+     "en": [
+      "The thief is running.",
+      "The thief is running with the cake.",
+      "The thief is running with the cake, and he is very fast."
+     ],
+     "enTr": [
+      "Hırsız koşuyor.",
+      "Hırsız pastayla birlikte koşuyor.",
+      "Hırsız pastayı taşıyor ve çok hızlı koşuyor."
+     ],
+     "emoji": "🦹",
+     "kind": "CITY",
+     "problem": "CHASE",
+     "successTr": "Hırsızı yakaladın! Pasta Selin'e geri döndü."
+    },
+    {
+     "tr": "Pasta yerine geri geldi. Selin mutlu bir şekilde sana el salladı.",
+     "en": [
+      "The cake is back.",
+      "The birthday cake is back on the table.",
+      "Selin smiles, and her birthday cake is back on the table."
+     ],
+     "enTr": [
+      "Pasta geri geldi.",
+      "Doğum günü pastası yine masada.",
+      "Selin gülümsüyor ve doğum günü pastası yine masada."
+     ],
+     "emoji": "🎂",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Doğum günü bugün tam zamanında kutlanacak. Sen de partinin kahramanısın!",
+     "en": [
+      "The party can start!",
+      "The birthday party can start now.",
+      "Selin blows out the candles with her friends today."
+     ],
+     "enTr": [
+      "Parti başlayabilir!",
+      "Doğum günü partisi şimdi başlayabilir.",
+      "Selin arkadaşlarıyla mumları bugün üfleyecek."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_zoo_monkey",
+   "emoji": "🐒",
+   "titleTr": "Şapkayı Çalan Maymun",
+   "titleEn": "The Monkey and the Hat",
+   "headlineEn": "HERO CATCHES THE NAUGHTY MONKEY!",
+   "headlineTr": "Kahraman yaramaz maymunu yakaladı!",
+   "scenes": [
+    {
+     "tr": "Sen hayvanat bahçesinde yürürken bakıcı Murat Abi'yi gördün. Maymunun adı Fındık.",
+     "en": [
+      "A monkey is here.",
+      "The zoo keeper's monkey is named Fındık.",
+      "The keeper Murat is nearby, and his monkey is named Fındık."
+     ],
+     "enTr": [
+      "Burada bir maymun var.",
+      "Bahçedeki maymunun adı Fındık.",
+      "Bakıcı Murat yakında, maymununun adı Fındık."
+     ],
+     "emoji": "🐒",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Fındık kafesin kapısını açtı ve sıvıştı. Ece'nin kırmızı şapkasını kapıp ağaca tırmandı!",
+     "en": [
+      "The hat is gone!",
+      "The monkey takes Ece's red hat and climbs.",
+      "The naughty monkey takes Ece's red hat and climbs a tree fast."
+     ],
+     "enTr": [
+      "Şapka gitti!",
+      "Maymun Ece'nin kırmızı şapkasını alıyor ve tırmanıyor.",
+      "Yaramaz maymun Ece'nin kırmızı şapkasını alıp hızla ağaca tırmanıyor."
+     ],
+     "emoji": "🐒",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Maymun dallardan dallara hızla zıplıyor. Maymunu nasıl yakalayacaksın?",
+     "en": [
+      "The monkey is jumping.",
+      "The monkey is jumping from tree to tree.",
+      "The monkey is jumping from branch to branch with the hat."
+     ],
+     "enTr": [
+      "Maymun zıplıyor.",
+      "Maymun ağaçtan ağaca zıplıyor.",
+      "Maymun şapkayla birlikte daldan dala zıplıyor."
+     ],
+     "emoji": "🐒",
+     "kind": "PARK",
+     "problem": "CHASE",
+     "successTr": "Maymunu yakaladın! Şapka Ece'ye geri döndü."
+    },
+    {
+     "tr": "Ece şapkasına kavuştu ve sana gülümsedi. Fındık da kafesine geri döndü.",
+     "en": [
+      "The hat is back.",
+      "Ece has her red hat back now.",
+      "Ece smiles, and the monkey goes back to its cage."
+     ],
+     "enTr": [
+      "Şapka geri geldi.",
+      "Ece kırmızı şapkasına tekrar kavuştu şimdi.",
+      "Ece gülümsüyor ve maymun kafesine geri dönüyor."
+     ],
+     "emoji": "🐒",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Bahçede bugün kahkahalar var. Bir sonraki maceran seni bekliyor, kahraman!",
+     "en": [
+      "Everyone laughs.",
+      "The zoo is full of laughter now.",
+      "The zoo is happy, and everyone is laughing with you."
+     ],
+     "enTr": [
+      "Herkes gülüyor.",
+      "Hayvanat bahçesi şimdi kahkahayla dolu.",
+      "Hayvanat bahçesi mutlu ve herkes seninle gülüyor."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_runaway_dog",
+   "emoji": "🐕",
+   "titleTr": "Kaçan Köpek",
+   "titleEn": "The Runaway Dog",
+   "headlineEn": "HERO CATCHES THE RUNAWAY DOG!",
+   "headlineTr": "Kahraman kaçan köpeği yakaladı!",
+   "scenes": [
+    {
+     "tr": "Parkta yürürken küçük Ela'yı gördün. Yanında beyaz tüylü köpeği Boncuk vardı.",
+     "en": [
+      "A dog is here.",
+      "Ela has a white dog named Boncuk.",
+      "Little Ela is walking her white dog, Boncuk, in the park."
+     ],
+     "enTr": [
+      "Burada bir köpek var.",
+      "Ela'nın beyaz bir köpeği var, adı Boncuk.",
+      "Küçük Ela beyaz köpeği Boncuk'la parkta yürüyor."
+     ],
+     "emoji": "🐕",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Boncuk birden tasmasından kurtuldu ve koşmaya başladı! Ela 'Boncuk!' diye bağırdı.",
+     "en": [
+      "The dog is running.",
+      "Boncuk pulls free and runs away fast.",
+      "Boncuk pulls free from the leash and runs far away fast."
+     ],
+     "enTr": [
+      "Köpek koşuyor.",
+      "Boncuk tasmadan kurtulup hızla kaçıyor.",
+      "Boncuk tasmadan kurtulup uzağa, hızla koşarak kaçıyor."
+     ],
+     "emoji": "🐕",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Boncuk çimenlerin üstünden hızla koşuyor. Boncuğu nasıl yakalayacaksın?",
+     "en": [
+      "The dog is fast.",
+      "The dog runs fast across the green grass.",
+      "The dog runs fast across the green grass toward the gate."
+     ],
+     "enTr": [
+      "Köpek hızlı.",
+      "Köpek yeşil çimenlerin üstünde hızla koşuyor.",
+      "Köpek yeşil çimenlerin üstünden hızla bahçe kapısına doğru koşuyor."
+     ],
+     "emoji": "🐕",
+     "kind": "PARK",
+     "problem": "CHASE",
+     "successTr": "Boncuğu yakaladın! Ela'nın yanına güvenle döndü."
+    },
+    {
+     "tr": "Ela Boncuğu kucakladı ve sana teşekkür etti. Boncuk kuyruğunu sallıyor.",
+     "en": [
+      "The dog is safe.",
+      "Ela hugs Boncuk, and the dog is safe.",
+      "Ela hugs her dog, and Boncuk wags his tail happily."
+     ],
+     "enTr": [
+      "Köpek güvende.",
+      "Ela Boncuk'a sarılıyor ve köpek güvende.",
+      "Ela köpeğine sarılıyor ve Boncuk mutlu mutlu kuyruk sallıyor."
+     ],
+     "emoji": "🐕",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Bahçe bugün çok neşeli. Ela ve Boncuk seni hiç unutmayacak!",
+     "en": [
+      "Ela is happy.",
+      "Ela and Boncuk are very happy now.",
+      "Ela and Boncuk are happy, and they will remember you always."
+     ],
+     "enTr": [
+      "Ela mutlu.",
+      "Ela ve Boncuk şimdi çok mutlu.",
+      "Ela ve Boncuk mutlu ve seni her zaman hatırlayacaklar."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_jewel_thief",
+   "emoji": "👑",
+   "titleTr": "Müzedeki Altın Taç",
+   "titleEn": "The Golden Crown",
+   "headlineEn": "HERO CATCHES THE CROWN THIEF!",
+   "headlineTr": "Kahraman taç hırsızını yakaladı!",
+   "scenes": [
+    {
+     "tr": "Gece sen müzenin önünden geçerken bekçi Nuriye Hanım'ı gördün. Sergideki altın tacı kontrol ediyordu.",
+     "en": [
+      "The crown is here.",
+      "The golden crown is in the museum.",
+      "The night is dark, and the golden crown is in the museum."
+     ],
+     "enTr": [
+      "Taç burada.",
+      "Altın taç müzede.",
+      "Gece karanlık ve altın taç müzenin içinde."
+     ],
+     "emoji": "👑",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Bir gölge sessizce içeri girdi. Taç sergi camından alındı ve hırsız kaçmaya başladı!",
+     "en": [
+      "The crown is gone!",
+      "A thief takes the crown and runs away.",
+      "A thief quietly takes the golden crown and runs out the door."
+     ],
+     "enTr": [
+      "Taç gitti!",
+      "Bir hırsız tacı alıp kaçıyor.",
+      "Bir hırsız sessizce altın tacı alıp kapıdan kaçıyor."
+     ],
+     "emoji": "👑",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Hırsız gece sokaklarda hızla koşuyor. Hırsızı nasıl yakalayacaksın?",
+     "en": [
+      "The thief is running.",
+      "The thief runs fast in the dark street.",
+      "The thief runs fast in the dark street with the golden crown."
+     ],
+     "enTr": [
+      "Hırsız koşuyor.",
+      "Hırsız karanlık sokakta hızla koşuyor.",
+      "Hırsız altın tacı taşıyor ve karanlık sokakta hızla koşuyor."
+     ],
+     "emoji": "🦹",
+     "kind": "NIGHT",
+     "problem": "CHASE",
+     "successTr": "Hırsızı yakaladın! Altın taç müzeye geri döndü."
+    },
+    {
+     "tr": "Taç yerine geri kondu. Nuriye Hanım sana teşekkür etti ve gülümsedi.",
+     "en": [
+      "The crown is back.",
+      "The golden crown is back in the museum.",
+      "Nuriye smiles, and the golden crown is safe in the museum."
+     ],
+     "enTr": [
+      "Taç geri geldi.",
+      "Altın taç yine müzede.",
+      "Nuriye Hanım gülümsüyor ve altın taç müzede güvende."
+     ],
+     "emoji": "👑",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Gece artık sakin ve tatlı. Bir sonraki maceran için dinlen, kahraman!",
+     "en": [
+      "Everyone sleeps well.",
+      "The museum is quiet and safe now.",
+      "The night is calm, and everyone can sleep well now."
+     ],
+     "enTr": [
+      "Herkes iyi uyuyor.",
+      "Müze şimdi sessiz ve güvende.",
+      "Gece sakin ve herkes şimdi rahatça uyuyabiliyor."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_falling_plane",
+   "emoji": "✈️",
+   "titleTr": "Düşen Küçük Uçak",
+   "titleEn": "The Falling Little Plane",
+   "headlineEn": "HERO SAVES THE LITTLE PLANE!",
+   "headlineTr": "Kahraman küçük uçağı kurtardı!",
+   "scenes": [
+    {
+     "tr": "Sen şehir meydanında dururken kırmızı küçük bir uçak gördün. Pilot Cem Abi uçağı kullanıyordu.",
+     "en": [
+      "A small plane flies.",
+      "A small red plane is in the sky.",
+      "Pilot Cem flies a small red plane over the busy city."
+     ],
+     "enTr": [
+      "Küçük bir uçak uçuyor.",
+      "Küçük kırmızı bir uçak gökyüzünde.",
+      "Pilot Cem küçük kırmızı uçağı kalabalık şehrin üstünde uçuruyor."
+     ],
+     "emoji": "✈️",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Uçağın motoru aniden durdu! Uçak yavaş yavaş aşağı düşmeye başladı.",
+     "en": [
+      "The engine stops.",
+      "The engine stops, and the plane falls.",
+      "The engine stops, and the little plane starts to fall down."
+     ],
+     "enTr": [
+      "Motor durdu.",
+      "Motor durdu ve uçak düşüyor.",
+      "Motor durdu ve küçük uçak aşağı düşmeye başlıyor."
+     ],
+     "emoji": "✈️",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Uçak hızla aşağı iniyor ve düşmek üzere. Onu nasıl yavaşça indireceksin?",
+     "en": [
+      "The plane is falling.",
+      "The little plane is falling down fast.",
+      "The little plane is falling down fast, and Cem needs help."
+     ],
+     "enTr": [
+      "Uçak düşüyor.",
+      "Küçük uçak hızla aşağı düşüyor.",
+      "Küçük uçak hızla aşağı düşüyor ve Cem'in yardıma ihtiyacı var."
+     ],
+     "emoji": "✈️",
+     "kind": "CITY",
+     "problem": "HEAVY",
+     "successTr": "Uçağı yavaşça indirdin! Cem Abi güvende."
+    },
+    {
+     "tr": "Uçak yumuşak bir şekilde yere indi. Cem Abi sana sarılıp teşekkür etti.",
+     "en": [
+      "The plane is safe.",
+      "The plane lands softly, and Cem is safe.",
+      "The plane lands softly on the field, and Cem thanks you."
+     ],
+     "enTr": [
+      "Uçak güvende.",
+      "Uçak yumuşakça indi ve Cem güvende.",
+      "Uçak yere yumuşakça indi ve Cem sana teşekkür ediyor."
+     ],
+     "emoji": "✈️",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Gökyüzü yine mavi ve sakin. Cem Abi yeni uçuşlarda seni bekliyor, kahraman!",
+     "en": [
+      "The sky is blue.",
+      "The sky is blue and calm again.",
+      "The sky is blue again, and everyone is happy and safe now."
+     ],
+     "enTr": [
+      "Gökyüzü mavi.",
+      "Gökyüzü yine mavi ve sakin.",
+      "Gökyüzü yeniden mavi ve herkes şimdi mutlu ve güvende."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_car_rock",
+   "emoji": "🚗",
+   "titleTr": "Yoldaki Kaya",
+   "titleEn": "The Rock on the Road",
+   "headlineEn": "HERO CLEARS THE MOUNTAIN ROAD!",
+   "headlineTr": "Kahraman dağ yolunu temizledi!",
+   "scenes": [
+    {
+     "tr": "Sen dağ yolunda yürürken Yıldız Hanım'ın arabasını gördün. Oğlu Emre camdan el sallıyordu.",
+     "en": [
+      "A car is here.",
+      "Yıldız has a car on the mountain road.",
+      "Yıldız and her son Emre are in the car on the road."
+     ],
+     "enTr": [
+      "Burada bir araba var.",
+      "Yıldız'ın arabası dağ yolunda.",
+      "Yıldız ve oğlu Emre arabada, yolda duruyorlar."
+     ],
+     "emoji": "🚗",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Birden dağdan büyük bir kaya yuvarlandı. Kaya tam arabanın önüne düştü ve yolu kapattı!",
+     "en": [
+      "A rock fell down.",
+      "A big rock falls and blocks the road.",
+      "A big rock falls from the mountain and blocks the road now."
+     ],
+     "enTr": [
+      "Bir kaya düştü.",
+      "Büyük bir kaya düşüyor ve yolu kapatıyor.",
+      "Büyük bir kaya dağdan düşüyor ve yolu şimdi kapatıyor."
+     ],
+     "emoji": "🪨",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Kaya çok ağır ve araba geçemiyor. Bu kayayı nasıl yoldan çekeceksin?",
+     "en": [
+      "The rock is big.",
+      "The big rock blocks the road.",
+      "The heavy rock blocks the road, and the car cannot pass."
+     ],
+     "enTr": [
+      "Kaya çok büyük.",
+      "Büyük kaya yolu kapatıyor.",
+      "Ağır kaya yolu kapatıyor ve araba geçemiyor."
+     ],
+     "emoji": "🪨",
+     "kind": "FOREST",
+     "problem": "HEAVY",
+     "successTr": "Kayayı yoldan çektin! Yol artık açık."
+    },
+    {
+     "tr": "Yol açıldı. Yıldız Hanım ve Emre arabaya binip sana el salladılar.",
+     "en": [
+      "The road is open.",
+      "The road is open now.",
+      "The road is open, and the car can drive on again."
+     ],
+     "enTr": [
+      "Yol açık.",
+      "Yol şimdi açık.",
+      "Yol açık ve araba yine yoluna devam edebiliyor."
+     ],
+     "emoji": "🚗",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Dağ yolu bugün çok güzel. Emre sana büyük bir alkış tutuyor, kahraman!",
+     "en": [
+      "Everyone is safe.",
+      "The family is happy on the mountain road.",
+      "The family drives on the mountain road and smiles at you."
+     ],
+     "enTr": [
+      "Herkes güvende.",
+      "Aile dağ yolunda mutlu.",
+      "Aile dağ yolunda sürerken sana gülümsüyor."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_broken_bridge",
+   "emoji": "🌉",
+   "titleTr": "Kırık Köprü",
+   "titleEn": "The Broken Bridge",
+   "headlineEn": "HERO FIXES THE BROKEN BRIDGE!",
+   "headlineTr": "Kahraman kırık köprüyü onardı!",
+   "scenes": [
+    {
+     "tr": "Sen ormanda yürürken okul otobüsünü gördün. Öğretmen Nazlı Hanım çocuklara bir şarkı söylüyordu.",
+     "en": [
+      "A bus is here.",
+      "A school bus is on the forest road.",
+      "Teacher Nazlı and the children sing on the school bus."
+     ],
+     "enTr": [
+      "Bir otobüs burada.",
+      "Okul otobüsü orman yolunda.",
+      "Öğretmen Nazlı ve çocuklar okul otobüsünde şarkı söylüyor."
+     ],
+     "emoji": "🌉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Otobüs köprüye yaklaştı. Ama köprü çatladı ve ortadan ikiye kırıldı!",
+     "en": [
+      "The bridge is broken.",
+      "The bridge breaks, and the bus stops.",
+      "The old bridge breaks in the middle, and the bus stops now."
+     ],
+     "enTr": [
+      "Köprü kırıldı.",
+      "Köprü kırılıyor ve otobüs duruyor.",
+      "Eski köprü ortadan kırılıyor ve otobüs şimdi duruyor."
+     ],
+     "emoji": "🌉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Köprünün iki yarısı arasında büyük bir boşluk var. Bu boşluğu nasıl kapatacaksın?",
+     "en": [
+      "There is a gap.",
+      "There is a big gap in the bridge.",
+      "There is a big gap, and the bus cannot cross the bridge."
+     ],
+     "enTr": [
+      "Bir boşluk var.",
+      "Köprüde büyük bir boşluk var.",
+      "Büyük bir boşluk var ve otobüs köprüyü geçemiyor."
+     ],
+     "emoji": "🌉",
+     "kind": "FOREST",
+     "problem": "HEAVY",
+     "successTr": "Boşluğu kapattın! Otobüs güvenle karşıya geçti."
+    },
+    {
+     "tr": "Otobüs köprüyü geçti. Çocuklar sevinçle el çırptı ve sana teşekkür etti.",
+     "en": [
+      "The bus is across.",
+      "The bus is across the bridge now.",
+      "The children clap, and the bus crosses the bridge safely."
+     ],
+     "enTr": [
+      "Otobüs karşıda.",
+      "Otobüs şimdi köprünün karşısında.",
+      "Çocuklar alkışlıyor ve otobüs köprüden güvenle geçiyor."
+     ],
+     "emoji": "🌉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman yolu yine açık. Çocuklar okulda seni anlatacak, kahraman!",
+     "en": [
+      "The children are safe.",
+      "The children wave at you from the bus.",
+      "The children wave at you and sing a happy song."
+     ],
+     "enTr": [
+      "Çocuklar güvende.",
+      "Çocuklar otobüsten sana el sallıyor.",
+      "Çocuklar sana el sallıyor ve mutlu bir şarkı söylüyor."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_tree_road",
+   "emoji": "🚑",
+   "titleTr": "Devrilen Ağaç",
+   "titleEn": "The Fallen Tree",
+   "headlineEn": "HERO CLEARS THE ROAD FAST!",
+   "headlineTr": "Kahraman yolu hızla açtı!",
+   "scenes": [
+    {
+     "tr": "Sen şehirde yürürken ambulansın sirenini duydun. Şoför Kemal Abi acele ediyordu.",
+     "en": [
+      "An ambulance is here.",
+      "An ambulance is on the busy street.",
+      "Driver Kemal hurries the ambulance down the busy city street."
+     ],
+     "enTr": [
+      "Burada bir ambulans var.",
+      "Ambulans kalabalık caddede.",
+      "Şoför Kemal ambulansı şehrin kalabalık caddesinde hızla sürüyor."
+     ],
+     "emoji": "🚑",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Fırtına çok sert esti. Yolun ortasına dev bir ağaç devrildi ve yolu kapattı!",
+     "en": [
+      "A tree fell down.",
+      "A big tree falls and blocks the road.",
+      "A storm blows, and a huge tree falls across the road."
+     ],
+     "enTr": [
+      "Bir ağaç devrildi.",
+      "Büyük bir ağaç düşüyor ve yolu kapatıyor.",
+      "Bir fırtına esiyor ve kocaman bir ağaç yolun üstüne düşüyor."
+     ],
+     "emoji": "🌳",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Ağaç çok kalın ve ambulans geçemiyor. Bu ağacı nasıl yoldan kaldıracaksın?",
+     "en": [
+      "The tree is big.",
+      "The big tree blocks the road.",
+      "The huge tree blocks the road, and the ambulance cannot pass."
+     ],
+     "enTr": [
+      "Ağaç çok büyük.",
+      "Büyük ağaç yolu kapatıyor.",
+      "Dev ağaç yolu kapatıyor ve ambulans geçemiyor."
+     ],
+     "emoji": "🌳",
+     "kind": "CITY",
+     "problem": "HEAVY",
+     "successTr": "Ağacı yoldan kaldırdın! Ambulans hızla geçti."
+    },
+    {
+     "tr": "Ambulans yola devam etti. Kemal Abi sana el sallayıp teşekkür etti.",
+     "en": [
+      "The road is clear.",
+      "The ambulance can go now.",
+      "Kemal waves and thanks you as the ambulance drives away."
+     ],
+     "enTr": [
+      "Yol açık.",
+      "Ambulans şimdi gidebilir.",
+      "Kemal Abi el sallıyor ve ambulans uzaklaşırken sana teşekkür ediyor."
+     ],
+     "emoji": "🚑",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Fırtına bitti, gökyüzü açıldı. Şehir sana çok teşekkür ediyor, kahraman!",
+     "en": [
+      "The storm is gone.",
+      "The storm is over now.",
+      "The storm is over, and the whole city is safe and happy."
+     ],
+     "enTr": [
+      "Fırtına bitti.",
+      "Fırtına şimdi bitti.",
+      "Fırtına bitti ve bütün şehir güvende ve mutlu."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_train_stuck",
+   "emoji": "🚂",
+   "titleTr": "Duran Tren",
+   "titleEn": "The Stuck Train",
+   "headlineEn": "HERO CLEARS THE TRAIN TRACK!",
+   "headlineTr": "Kahraman tren yolunu temizledi!",
+   "scenes": [
+    {
+     "tr": "Sen ormanın kenarında bir tren gördün. Makinist Yusuf Amca treni sakin sakin sürüyordu.",
+     "en": [
+      "A train is here.",
+      "A train goes through the green forest.",
+      "Driver Yusuf drives the train through the quiet green forest."
+     ],
+     "enTr": [
+      "Burada bir tren var.",
+      "Tren yeşil ormanda ilerliyor.",
+      "Makinist Yusuf treni sessiz yeşil ormanın içinden sürüyor."
+     ],
+     "emoji": "🚂",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Tam o sırada tepeden büyük bir kaya yuvarlandı. Kaya raylara düşüp tren durdu!",
+     "en": [
+      "The train stops.",
+      "A rock falls on the tracks.",
+      "A rock falls on the tracks, and the train stops suddenly now."
+     ],
+     "enTr": [
+      "Tren durdu.",
+      "Raylara bir kaya düştü.",
+      "Raylara bir kaya düştü ve tren aniden şimdi durdu."
+     ],
+     "emoji": "🚂",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Kaya raylarda duruyor ve tren ilerleyemiyor. Kayayı nasıl raydan kaldıracaksın?",
+     "en": [
+      "The rock is stuck.",
+      "The rock is on the rails.",
+      "The big rock is on the rails, and the train cannot move."
+     ],
+     "enTr": [
+      "Kaya sıkıştı.",
+      "Kaya raylarda.",
+      "Büyük kaya raylarda duruyor ve tren hareket edemiyor."
+     ],
+     "emoji": "🪨",
+     "kind": "FOREST",
+     "problem": "HEAVY",
+     "successTr": "Kayayı raydan kaldırdın! Tren yola devam etti."
+    },
+    {
+     "tr": "Raylar açıldı. Yusuf Amca sana el sallayıp düdüğünü çaldı.",
+     "en": [
+      "The tracks are clear.",
+      "The train can go now.",
+      "The train whistles happily, and Yusuf waves to you."
+     ],
+     "enTr": [
+      "Raylar açık.",
+      "Tren şimdi gidebilir.",
+      "Tren neşeyle düdük çalıyor ve Yusuf sana el sallıyor."
+     ],
+     "emoji": "🚂",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman tren yolu bugün çok neşeli. Yolcular sana yolculuk boyunca teşekkür edecek!",
+     "en": [
+      "The passengers are smiling.",
+      "The passengers wave from the windows now.",
+      "The passengers smile at you from the train windows."
+     ],
+     "enTr": [
+      "Yolcular gülümsüyor.",
+      "Yolcular şimdi pencereden el sallıyor.",
+      "Yolcular trenin pencerelerinden sana gülümsüyor."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_stuck_elevator",
+   "emoji": "🛗",
+   "titleTr": "Takılan Asansör",
+   "titleEn": "The Stuck Elevator",
+   "headlineEn": "HERO FREES THE STUCK ELEVATOR!",
+   "headlineTr": "Kahraman takılan asansörü kurtardı!",
+   "scenes": [
+    {
+     "tr": "Sen apartmanın önünden geçerken Rıza Dede'yi gördün. Torunu Eylül ile asansöre binmek üzereydiler.",
+     "en": [
+      "An elevator is here.",
+      "A grandpa and a girl wait.",
+      "Grandpa Rıza and his granddaughter Eylül wait for the elevator."
+     ],
+     "enTr": [
+      "Burada bir asansör var.",
+      "Bir dede ve bir kız bekliyor.",
+      "Dede Rıza ve torunu Eylül asansörü bekliyor."
+     ],
+     "emoji": "🛗",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Asansöre bindiler ve kapı kapandı. Asansör birden iki kat arasında takıldı!",
+     "en": [
+      "The elevator stops.",
+      "The elevator stops between two floors.",
+      "The door closes, and the elevator stops between two floors."
+     ],
+     "enTr": [
+      "Asansör durdu.",
+      "Asansör iki kat arasında durdu.",
+      "Kapı kapanır ve asansör iki kat arasında durur."
+     ],
+     "emoji": "🛗",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Asansör iki kat arasında sıkıştı ve kapı açılmıyor. Onları nasıl çıkaracaksın?",
+     "en": [
+      "The elevator is stuck.",
+      "The elevator is stuck between floors.",
+      "The elevator is stuck, and the door will not open."
+     ],
+     "enTr": [
+      "Asansör sıkıştı.",
+      "Asansör iki kat arasında sıkışmış.",
+      "Asansör sıkıştı ve kapı açılmıyor."
+     ],
+     "emoji": "🛗",
+     "kind": "CITY",
+     "problem": "HEAVY",
+     "successTr": "Asansörü kurtardın! Rıza Dede ve Eylül çıktı."
+    },
+    {
+     "tr": "Kapı açıldı ve Eylül sevinçle dedesine sarıldı. Rıza Dede sana teşekkür etti.",
+     "en": [
+      "The door is open.",
+      "The door is open, and they are safe.",
+      "The door opens, and Eylül hugs her grandpa happily."
+     ],
+     "enTr": [
+      "Kapı açık.",
+      "Kapı açıldı ve ikisi güvende.",
+      "Kapı açıldı ve Eylül mutlu bir şekilde dedesine sarıldı."
+     ],
+     "emoji": "🛗",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Apartman bugün çok neşeli. Eylül seni arkadaşlarına anlatacak, kahraman!",
+     "en": [
+      "They are all smiling now.",
+      "Grandpa and Eylül are happy now.",
+      "Grandpa and Eylül are happy, and they will tell everyone about you."
+     ],
+     "enTr": [
+      "Hepsi şimdi gülüyor.",
+      "Dede ve Eylül şimdi mutlu.",
+      "Dede ve Eylül mutlu ve seni herkese anlatacaklar."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_house_fire",
+   "emoji": "🏠",
+   "titleTr": "Mutfaktaki Yangın",
+   "titleEn": "The Kitchen Fire",
+   "headlineEn": "HERO STOPS THE KITCHEN FIRE!",
+   "headlineTr": "Kahraman mutfaktaki yangını söndürdü!",
+   "scenes": [
+    {
+     "tr": "Şehirde yürürken Ayşe'nin evinden duman görürsün. Kedisi Tombik de içeride!",
+     "en": [
+      "Smoke is coming out.",
+      "Smoke is coming out of a kitchen window.",
+      "Thick smoke is coming out of Ayşe's kitchen window now."
+     ],
+     "enTr": [
+      "Duman çıkıyor.",
+      "Bir mutfak penceresinden duman çıkıyor.",
+      "Ayşe'nin mutfak penceresinden kalın duman çıkıyor şimdi."
+     ],
+     "emoji": "🏠",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Ayşe ve ailesi dışarıda, güvende. Ama Tombik hâlâ içeride ve çok korkuyor.",
+     "en": [
+      "Ayşe is outside now.",
+      "Ayşe's family is outside. Their cat is inside.",
+      "Ayşe and her family are outside, but their cat is inside."
+     ],
+     "enTr": [
+      "Ayşe şimdi dışarıda.",
+      "Ayşe'nin ailesi dışarıda. Kedileri içeride.",
+      "Ayşe ve ailesi dışarıda, ama kedileri içeride."
+     ],
+     "emoji": "🐈",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Ev çok duman dolu ve alevler yükseliyor. Yangını nasıl söndüreceksin?",
+     "en": [
+      "The kitchen is on fire.",
+      "The kitchen is full of smoke and fire.",
+      "The kitchen is full of smoke, and fire is growing fast now."
+     ],
+     "enTr": [
+      "Mutfakta yangın var.",
+      "Mutfak duman ve alevle dolu.",
+      "Mutfak dumanla dolu ve alevler hızla büyüyor şimdi."
+     ],
+     "emoji": "🔥",
+     "kind": "CITY",
+     "problem": "FIRE",
+     "successTr": "Yangını söndürdün! Herkes artık güvende."
+    },
+    {
+     "tr": "Yangın söndü ve itfaiyeciler yardım etti. Tombik güvenle Ayşe'nin kucağına döndü.",
+     "en": [
+      "The fire is out.",
+      "The fire is out, and the family smiles.",
+      "The firefighters are helping the family, and the cat is safe."
+     ],
+     "enTr": [
+      "Yangın söndü.",
+      "Yangın söndü ve aile gülümsüyor.",
+      "İtfaiyeciler aileye yardım ediyor ve kedi güvende."
+     ],
+     "emoji": "🚒",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Herkes mutlu. Ev tekrar sıcacık bir yuva oldu, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the little house now.",
+      "Everyone is happy, and Tombik sleeps on Ayşe's bed now."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Küçük evde herkes şimdi mutlu.",
+      "Herkes mutlu ve Tombik şimdi Ayşe'nin yatağında uyuyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_forest_fire",
+   "emoji": "🦊",
+   "titleTr": "Ormandaki Yangın",
+   "titleEn": "The Forest Fire",
+   "headlineEn": "HERO PUTS OUT THE FOREST FIRE!",
+   "headlineTr": "Kahraman orman yangınını söndürdü!",
+   "scenes": [
+    {
+     "tr": "Ormanda yürürken bir duman gördün. Kızıl adında küçük bir tilki sana bakıyor.",
+     "en": [
+      "Smoke is rising.",
+      "Smoke is rising over the forest trees.",
+      "Thin smoke is rising above the tall trees in the forest now."
+     ],
+     "enTr": [
+      "Duman yükseliyor.",
+      "Ormanın üstünde duman yükseliyor.",
+      "İnce bir duman, ormandaki uzun ağaçların üstünde yükseliyor."
+     ],
+     "emoji": "💨",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Kızıl'ın ailesi kaçmaya hazırlanıyor. Ormandaki küçük kuşlar da korkuyor.",
+     "en": [
+      "The animals are scared.",
+      "The animals are running away from the smoke.",
+      "Birds and rabbits are running away from the smoke and fire now."
+     ],
+     "enTr": [
+      "Hayvanlar korkuyor.",
+      "Hayvanlar dumandan kaçıyor.",
+      "Kuşlar ve tavşanlar dumandan ve alevden şimdi kaçıyor."
+     ],
+     "emoji": "🐇",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Küçük bir yangın büyüyor, rüzgâr alevleri ağaçlara taşıyor. Yangını nasıl söndüreceksin?",
+     "en": [
+      "The forest fire is growing.",
+      "The forest fire is growing fast now.",
+      "The small fire is growing fast, and the wind pushes it."
+     ],
+     "enTr": [
+      "Orman yangını büyüyor.",
+      "Orman yangını şimdi hızla büyüyor.",
+      "Küçük yangın hızla büyüyor ve rüzgâr onu itiyor."
+     ],
+     "emoji": "🔥",
+     "kind": "FOREST",
+     "problem": "FIRE",
+     "successTr": "Yangını söndürdün! Orman artık güvende."
+    },
+    {
+     "tr": "Yangın söndü ve dumanlar dağıldı. Kızıl ailesine sevinçle geri döndü.",
+     "en": [
+      "The fire is out.",
+      "The fire is out, and the birds sing.",
+      "The fire is out, and the animals return to their homes."
+     ],
+     "enTr": [
+      "Yangın söndü.",
+      "Yangın söndü ve kuşlar şarkı söylüyor.",
+      "Yangın söndü ve hayvanlar yuvalarına geri dönüyor."
+     ],
+     "emoji": "🌳",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman huzur buldu. Sen de yeni bir maceraya hazır mısın, kahraman?",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the forest now.",
+      "The forest is calm, and all the animals are happy together."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Ormanda herkes şimdi mutlu.",
+      "Orman sakin ve bütün hayvanlar birlikte mutlu."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_bakery_oven",
+   "emoji": "🥖",
+   "titleTr": "Fırıncının Fırını",
+   "titleEn": "The Baker's Oven",
+   "headlineEn": "HERO SAVES THE BAKER'S BREAD!",
+   "headlineTr": "Kahraman fırıncının ekmeklerini kurtardı!",
+   "scenes": [
+    {
+     "tr": "Şehirde yürürken sıcak ekmek kokusu alırsın. Hüseyin Usta'nın fırınında torunu Ece de var.",
+     "en": [
+      "Warm bread smells good.",
+      "The bakery smells of warm bread.",
+      "The bakery is full of the smell of warm bread now."
+     ],
+     "enTr": [
+      "Sıcak ekmek kokuyor.",
+      "Fırın sıcak ekmek kokuyor.",
+      "Fırın şimdi sıcak ekmek kokusuyla dolu."
+     ],
+     "emoji": "🥖",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Ece telaşla yardım istiyor. Fırının içinde ekmekler hâlâ pişiyor!",
+     "en": [
+      "Ece is very worried.",
+      "Ece is worried about the bread now.",
+      "Ece is very worried, and the bread is still in the oven."
+     ],
+     "enTr": [
+      "Ece çok endişeli.",
+      "Ece şimdi ekmekler için endişeli.",
+      "Ece çok endişeli ve ekmekler hâlâ fırında."
+     ],
+     "emoji": "👧",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Fırının içinde alevler yükseliyor ve ekmekler yanmak üzere. Yangını nasıl söndüreceksin?",
+     "en": [
+      "The oven is on fire.",
+      "The oven is on fire and bread burns.",
+      "Flames are coming out of the oven, and the bread is burning."
+     ],
+     "enTr": [
+      "Fırın alev aldı.",
+      "Fırın alev aldı ve ekmek yanıyor.",
+      "Fırından alevler çıkıyor ve ekmek yanıyor."
+     ],
+     "emoji": "🔥",
+     "kind": "CITY",
+     "problem": "FIRE",
+     "successTr": "Fırını söndürdün! Ekmekler kurtuldu."
+    },
+    {
+     "tr": "Ekmekler kurtuldu ve fırın yeniden çalışmaya başladı. Ece sana sarılıp gülümsedi.",
+     "en": [
+      "The bread is saved.",
+      "The bread is saved and safe.",
+      "The bread is saved, and Ece hugs the hero now."
+     ],
+     "enTr": [
+      "Ekmek kurtuldu.",
+      "Ekmek kurtuldu ve güvende.",
+      "Ekmek kurtuldu ve Ece kahramana sarılıyor."
+     ],
+     "emoji": "🍞",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Şehirde herkes mutlu. Yarın fırından yine taze ekmekler çıkacak, süper kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy at the bakery now.",
+      "Everyone is happy, and fresh bread smells good again today."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Fırında herkes şimdi mutlu.",
+      "Herkes mutlu ve taze ekmek yine güzel kokuyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_campfire",
+   "emoji": "⛺",
+   "titleTr": "Kamp Ateşi",
+   "titleEn": "The Campfire",
+   "headlineEn": "HERO PUTS OUT THE TENT FIRE!",
+   "headlineTr": "Kahraman çadırdaki yangını söndürdü!",
+   "scenes": [
+    {
+     "tr": "Ormanda bir kamp yerindesin. Emre ve kız kardeşi Derya akşam ateşinin yanında.",
+     "en": [
+      "A family sits by fire.",
+      "A family is sitting by the campfire tonight.",
+      "A family is sitting by the campfire in the quiet forest tonight."
+     ],
+     "enTr": [
+      "Bir aile ateşin başında.",
+      "Bir aile bu gece kamp ateşinin yanında.",
+      "Sessiz ormanda bir aile bu gece kamp ateşinin yanında oturuyor."
+     ],
+     "emoji": "⛺",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Emre ve Derya ateşte sosis pişiriyor. Gülüşmeler ormanda yankılanıyor.",
+     "en": [
+      "Emre and Derya are happy.",
+      "Emre and Derya are cooking sausages now.",
+      "Emre and his sister Derya are cooking sausages over the fire."
+     ],
+     "enTr": [
+      "Emre ile Derya mutlu.",
+      "Emre ile Derya şimdi sosis pişiriyor.",
+      "Emre ve kız kardeşi Derya ateşin üstünde sosis pişiriyor."
+     ],
+     "emoji": "🌭",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Rüzgâr ateşin kıvılcımlarını çadıra taşıdı. Çadır yanıyor! Yangını nasıl söndüreceksin?",
+     "en": [
+      "The tent is on fire.",
+      "Sparks from the fire hit the tent now.",
+      "Wind carries sparks from the campfire, and the tent catches fire."
+     ],
+     "enTr": [
+      "Çadır alev aldı.",
+      "Ateşin kıvılcımları çadıra değdi.",
+      "Rüzgâr kıvılcımları taşıyor ve çadır alev alıyor."
+     ],
+     "emoji": "🔥",
+     "kind": "FOREST",
+     "problem": "FIRE",
+     "successTr": "Çadırı söndürdün! Herkes güvende."
+    },
+    {
+     "tr": "Çadır kurtuldu. Emre ve Derya sana sevinçle teşekkür ediyor.",
+     "en": [
+      "The tent is safe.",
+      "The tent is safe, and the family smiles.",
+      "The tent is safe, and Emre thanks the brave hero now."
+     ],
+     "enTr": [
+      "Çadır güvende.",
+      "Çadır güvende ve aile gülümsüyor.",
+      "Çadır güvende ve Emre cesur kahramana teşekkür ediyor."
+     ],
+     "emoji": "⛺",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman yine sessiz ve huzurlu. Yeni maceralar seni bekliyor, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy by the campfire now.",
+      "Everyone is happy, and the stars shine above the quiet forest."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Kamp ateşinin yanında herkes şimdi mutlu.",
+      "Herkes mutlu ve yıldızlar sessiz ormanın üstünde parlıyor."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_barn_fire",
+   "emoji": "🐴",
+   "titleTr": "Köydeki Ahır",
+   "titleEn": "The Village Barn",
+   "headlineEn": "HERO SAVES THE HORSES TONIGHT!",
+   "headlineTr": "Kahraman atları bu gece kurtardı!",
+   "scenes": [
+    {
+     "tr": "Gece köyde yürürken ahırdan turuncu bir ışık görürsün. İçeride atları Kara ve Boncuk var.",
+     "en": [
+      "The barn light is orange.",
+      "An orange light is glowing in the barn.",
+      "An orange light is glowing through the barn window tonight."
+     ],
+     "enTr": [
+      "Ahırda turuncu bir ışık var.",
+      "Ahırda turuncu bir ışık parlıyor.",
+      "Ahırın penceresinden turuncu bir ışık bu gece parlıyor."
+     ],
+     "emoji": "🌙",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Ali Amca köy evinde uyuyor. Kara ve Boncuk ise dumandan korkuyor.",
+     "en": [
+      "Two horses are inside.",
+      "Ali is sleeping in the village house.",
+      "Ali's two horses are inside the barn, and Ali is asleep."
+     ],
+     "enTr": [
+      "İki at ahırın içinde.",
+      "Ali Amca köy evinde uyuyor.",
+      "Ali'nin iki atı ahırın içinde ve Ali Amca uyuyor."
+     ],
+     "emoji": "🐴",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Samandan alevler yükseliyor ve ahır dumanla doluyor. Atları nasıl kurtaracaksın?",
+     "en": [
+      "The barn is on fire.",
+      "The barn is full of smoke and fire.",
+      "Flames are rising in the barn, and smoke fills the room."
+     ],
+     "enTr": [
+      "Ahır alev alıyor.",
+      "Ahır dumanla ve alevle dolu.",
+      "Ahırda alevler yükseliyor ve duman odayı dolduruyor."
+     ],
+     "emoji": "🔥",
+     "kind": "NIGHT",
+     "problem": "FIRE",
+     "successTr": "Atları kurtardın! Hepsi güvende."
+    },
+    {
+     "tr": "Atlar güvenle dışarı çıktı. Ali Amca kalkıp sana sıkıca sarıldı.",
+     "en": [
+      "The horses are safe.",
+      "The horses are safe, and Ali is awake.",
+      "The horses are safe outside, and Ali hugs the hero now."
+     ],
+     "enTr": [
+      "Atlar güvende.",
+      "Atlar güvende ve Ali uyandı.",
+      "Atlar dışarıda güvende ve Ali kahramana sarılıyor."
+     ],
+     "emoji": "🐴",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Köy artık sakin. Ali Amca seni hiç unutmayacak, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the village tonight.",
+      "Everyone is happy, and the horses sleep quietly in the barn."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Köyde herkes bu gece mutlu.",
+      "Herkes mutlu ve atlar ahırda sessizce uyuyor."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_school_fire",
+   "emoji": "🏫",
+   "titleTr": "Okulun Laboratuvarı",
+   "titleEn": "The School Lab",
+   "headlineEn": "HERO PUTS OUT THE SCHOOL FIRE!",
+   "headlineTr": "Kahraman okuldaki yangını söndürdü!",
+   "scenes": [
+    {
+     "tr": "Okulun bahçesindesin. Öğretmen Selin Hanım ve öğrenci Kerem bahçede güvende.",
+     "en": [
+      "The students are outside.",
+      "Students are safe outside in the school garden.",
+      "The students are safe in the school garden, but smoke is rising."
+     ],
+     "enTr": [
+      "Öğrenciler dışarıda.",
+      "Öğrenciler okul bahçesinde güvende.",
+      "Öğrenciler okul bahçesinde güvende, ama duman yükseliyor."
+     ],
+     "emoji": "🏫",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Laboratuvarın kapısından duman çıkıyor. Bilim deneyleri içeride, sınıf da tehlikede.",
+     "en": [
+      "The lab door has smoke.",
+      "Smoke is coming from the lab door now.",
+      "The science class is inside, and smoke fills the lab now."
+     ],
+     "enTr": [
+      "Laboratuvarın kapısında duman var.",
+      "Laboratuvarın kapısından şimdi duman çıkıyor.",
+      "Fen sınıfı içeride ve duman laboratuvarı şimdi dolduruyor."
+     ],
+     "emoji": "🧪",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Laboratuvarda küçük bir yangın var ve sınıf tehlikede. Yangını nasıl söndüreceksin?",
+     "en": [
+      "The lab is on fire.",
+      "The small fire is in the science lab.",
+      "A small fire is growing, and the class is in danger."
+     ],
+     "enTr": [
+      "Laboratuvar alev aldı.",
+      "Küçük yangın fen laboratuvarında.",
+      "Küçük bir yangın büyüyor ve sınıf tehlikede."
+     ],
+     "emoji": "🔥",
+     "kind": "CITY",
+     "problem": "FIRE",
+     "successTr": "Yangını söndürdün! Sınıf kurtuldu."
+    },
+    {
+     "tr": "Sınıf kurtuldu, deneyler güvende. Öğrenciler bahçeden seni alkışlıyor.",
+     "en": [
+      "The class is safe.",
+      "The class is safe, and the students clap.",
+      "The class is safe, and the students clap for the hero now."
+     ],
+     "enTr": [
+      "Sınıf güvende.",
+      "Sınıf güvende ve öğrenciler alkışlıyor.",
+      "Sınıf güvende ve öğrenciler kahraman için alkışlıyor."
+     ],
+     "emoji": "🏫",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Okulda herkes mutlu. Yarın yeni deneyler için hepimiz sabırsızlanıyoruz, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy at school now.",
+      "Everyone is happy, and the students wave at the hero."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Okulda herkes şimdi mutlu.",
+      "Herkes mutlu ve öğrenciler kahramana el sallıyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_cave_lost",
+   "emoji": "🔦",
+   "titleTr": "Mağaradaki Kardeşler",
+   "titleEn": "The Siblings in the Cave",
+   "headlineEn": "HERO FINDS THE LOST SIBLINGS!",
+   "headlineTr": "Kahraman kayıp kardeşleri buldu!",
+   "scenes": [
+    {
+     "tr": "Ormanda bir mağara görürsün. Kardeşler Mert ve Ela mağaraya merakla bakıyor.",
+     "en": [
+      "A cave is nearby.",
+      "Two children look into a cave.",
+      "Two children are looking into a dark forest cave now."
+     ],
+     "enTr": [
+      "Bir mağara var.",
+      "İki çocuk bir mağaraya bakıyor.",
+      "İki çocuk karanlık orman mağarasına şimdi bakıyor."
+     ],
+     "emoji": "🕳️",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Mert ve Ela mağaraya girdi ama yolu kaybetti. Taş yollar dolambaçlı.",
+     "en": [
+      "The children are lost.",
+      "The children are lost in the cave now.",
+      "The two children walk in, and now they cannot find the way."
+     ],
+     "enTr": [
+      "Çocuklar kayboldu.",
+      "Çocuklar şimdi mağarada kayboldu.",
+      "İki çocuk içeri giriyor ve artık yolu bulamıyor."
+     ],
+     "emoji": "🧒",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Mağaranın içi çok karanlık ve çocuklar korkuyor. Onları nasıl bulacaksın?",
+     "en": [
+      "The cave is very dark.",
+      "It is dark, and the children are scared.",
+      "The cave is very dark, and the children feel scared now."
+     ],
+     "enTr": [
+      "Mağara çok karanlık.",
+      "Karanlık ve çocuklar korkuyor.",
+      "Mağara çok karanlık ve çocuklar şimdi korkuyor."
+     ],
+     "emoji": "🌑",
+     "kind": "FOREST",
+     "problem": "DARK",
+     "successTr": "Kardeşleri buldun! Şimdi ikisi de güvende."
+    },
+    {
+     "tr": "Mağaranın çıkışına doğru yürüyorlar. Mert ve Ela sana sevinçle el sallıyor.",
+     "en": [
+      "The children walk out.",
+      "The children walk out, and they smile now.",
+      "The children walk out of the cave with the hero's light."
+     ],
+     "enTr": [
+      "Çocuklar dışarı çıkıyor.",
+      "Çocuklar dışarı çıkıyor ve gülümsüyor.",
+      "Çocuklar kahramanın ışığıyla mağaranın dışına çıkıyor."
+     ],
+     "emoji": "🔦",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman yine sakin. Mert ve Ela annelerine kavuşup mutlu oldu, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the forest now.",
+      "The children hug their mother, and everyone is happy."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Ormanda herkes şimdi mutlu.",
+      "Çocuklar annelerine sarılıyor ve herkes mutlu."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_power_cut",
+   "emoji": "🏥",
+   "titleTr": "Karanlık Şehir",
+   "titleEn": "The Dark City",
+   "headlineEn": "HERO LIGHTS THE WAY TO HOSPITAL!",
+   "headlineTr": "Kahraman hastaneye giden yolu aydınlattı!",
+   "scenes": [
+    {
+     "tr": "Gece şehirde elektrikler kesildi. Sen ve doktor Zehra Hanım hastaneye yetişmek istiyorsunuz.",
+     "en": [
+      "The power is out.",
+      "The power is out in the whole city.",
+      "The power is out, and the city streets are very dark now."
+     ],
+     "enTr": [
+      "Elektrik kesildi.",
+      "Şehrin her yerinde elektrik kesildi.",
+      "Elektrik kesildi ve şehir sokakları şimdi çok karanlık."
+     ],
+     "emoji": "🌃",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Doktor Zehra Hanım'ın hastanedeki hastalar onu bekliyor. Yol çok karanlık ve zor.",
+     "en": [
+      "Doctor Zehra is hurrying.",
+      "Doctor Zehra needs to reach the hospital.",
+      "Doctor Zehra needs to reach the hospital, but the road is dark."
+     ],
+     "enTr": [
+      "Doktor Zehra acele ediyor.",
+      "Doktor Zehra hastaneye ulaşmalı.",
+      "Doktor Zehra hastaneye ulaşmalı ama yol çok karanlık."
+     ],
+     "emoji": "👩",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Sokaklarda ışık yok ve hastaneye giden yol görünmüyor. Yolu nasıl aydınlatacaksın?",
+     "en": [
+      "The street is dark.",
+      "The road to the hospital is dark.",
+      "The road to the hospital is dark, and no lights are on."
+     ],
+     "enTr": [
+      "Sokak karanlık.",
+      "Hastaneye giden yol karanlık.",
+      "Hastaneye giden yol karanlık ve hiçbir ışık yanmıyor."
+     ],
+     "emoji": "🌑",
+     "kind": "NIGHT",
+     "problem": "DARK",
+     "successTr": "Yolu aydınlattın! Doktor hastaneye ulaştı."
+    },
+    {
+     "tr": "Ortalık aydınlandı ve doktor hastaneye güvenle ulaştı. Herkes sana teşekkür ediyor.",
+     "en": [
+      "The road is bright now.",
+      "The road is bright, and the doctor arrives.",
+      "The road is bright, and the doctor reaches the hospital safely."
+     ],
+     "enTr": [
+      "Yol aydınlık şimdi.",
+      "Yol aydınlık ve doktor geliyor.",
+      "Yol aydınlık ve doktor hastaneye güvenle ulaşıyor."
+     ],
+     "emoji": "🏥",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Şehir yeniden parlıyor. Sen bu gece herkesin kahramanısın, süper kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy, and the city is bright.",
+      "The lights are back on, and everyone is happy tonight."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Herkes mutlu ve şehir parlak.",
+      "Işıklar yeniden yandı ve bu gece herkes mutlu."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_lost_child_night",
+   "emoji": "🎡",
+   "titleTr": "Panayırdaki Kayıp Kız",
+   "titleEn": "The Lost Girl at the Fair",
+   "headlineEn": "HERO FINDS THE LOST LITTLE GIRL!",
+   "headlineTr": "Kahraman kaybolan küçük kızı buldu!",
+   "scenes": [
+    {
+     "tr": "Gece panayırdasın. Küçük Nehir'in annesi dönme dolabın yanında onu arıyor.",
+     "en": [
+      "The fair is busy tonight.",
+      "The night fair is full of bright lights.",
+      "The night fair is full of bright lights and loud music now."
+     ],
+     "enTr": [
+      "Panayır bu gece kalabalık.",
+      "Gece panayırı parlak ışıklarla dolu.",
+      "Gece panayırı parlak ışıklar ve gürültülü müzikle dolu şimdi."
+     ],
+     "emoji": "🎡",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Nehir, şekerci tezgâhına bakarken annesini kaybetti. Şimdi çok korkuyor.",
+     "en": [
+      "Nehir is lost now.",
+      "Little Nehir is lost near the candy stand.",
+      "Little Nehir is lost, and she cannot find her mother now."
+     ],
+     "enTr": [
+      "Nehir kayboldu.",
+      "Küçük Nehir şekerci tezgâhının yanında kayboldu.",
+      "Küçük Nehir kayboldu ve annesini şimdi bulamıyor."
+     ],
+     "emoji": "🧒",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Panayırda ışıklar söndü ve Nehir karanlıkta kaldı. Onu annesine nasıl kavuşturacaksın?",
+     "en": [
+      "The fair is dark.",
+      "The fair lights are off now.",
+      "The fair lights are off, and Nehir is alone in the dark."
+     ],
+     "enTr": [
+      "Panayır karanlık.",
+      "Panayırın ışıkları şimdi kapalı.",
+      "Panayırın ışıkları kapalı ve Nehir karanlıkta yalnız."
+     ],
+     "emoji": "🌑",
+     "kind": "NIGHT",
+     "problem": "DARK",
+     "successTr": "Nehir'i buldun! Annesi çok sevindi."
+    },
+    {
+     "tr": "Fenerini yaktın ve Nehir'in sesini takip ettin. Nehir ağlamayı bıraktı.",
+     "en": [
+      "Nehir stops crying.",
+      "Nehir stops crying and smiles at you.",
+      "Nehir stops crying, and she sees her mother coming now."
+     ],
+     "enTr": [
+      "Nehir ağlamayı bıraktı.",
+      "Nehir ağlamayı bıraktı ve sana gülümsüyor.",
+      "Nehir ağlamayı bıraktı ve annesinin şimdi geldiğini görüyor."
+     ],
+     "emoji": "🔦",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Anne ve kız sıkıca sarıldı. Panayır yeniden parlak ışıklarla dolu, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Mother and Nehir are happy together now.",
+      "The mother hugs Nehir, and the fair lights are back on."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Anne ve Nehir şimdi birlikte mutlu.",
+      "Anne Nehir'e sarılıyor ve panayırın ışıkları yeniden yanıyor."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_mine_puppy",
+   "emoji": "🐕",
+   "titleTr": "Tünelde Yavru",
+   "titleEn": "The Puppy in the Tunnel",
+   "headlineEn": "HERO RESCUES THE LITTLE PUPPY!",
+   "headlineTr": "Kahraman minik yavruyu tünelden çıkardı!",
+   "scenes": [
+    {
+     "tr": "Ormanda yürürken eski bir tünel görürsün. Yavru köpek Tarçın ve sahibi Mert oraya bakıyor.",
+     "en": [
+      "An old tunnel is here.",
+      "An old tunnel is in the forest.",
+      "An old dark tunnel is hidden in the forest near the trees."
+     ],
+     "enTr": [
+      "Eski bir tünel var.",
+      "Ormanda eski bir tünel var.",
+      "Ormanda ağaçların arasında eski ve karanlık bir tünel saklı."
+     ],
+     "emoji": "🕳️",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Tarçın karanlık tünele daldı. Mert onu çağırıyor ama köpek dönmüyor.",
+     "en": [
+      "The puppy runs inside.",
+      "The puppy is inside the dark tunnel now.",
+      "Tarçın runs into the dark tunnel, and Mert is calling him."
+     ],
+     "enTr": [
+      "Yavru içeri koşuyor.",
+      "Yavru şimdi karanlık tünelin içinde.",
+      "Tarçın karanlık tünele koşuyor ve Mert onu çağırıyor."
+     ],
+     "emoji": "🐕",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Tünelin içi çok karanlık ve yerler kaygan. Tarçın'ı nasıl bulup çıkaracaksın?",
+     "en": [
+      "The tunnel is very dark.",
+      "The tunnel is dark and slippery.",
+      "The tunnel is very dark, and the floor is slippery and wet."
+     ],
+     "enTr": [
+      "Tünel çok karanlık.",
+      "Tünel karanlık ve kaygan.",
+      "Tünel çok karanlık ve zemin kaygan ve ıslak."
+     ],
+     "emoji": "🕳️",
+     "kind": "FOREST",
+     "problem": "DARK",
+     "successTr": "Tarçın'ı çıkardın! Artık güvende."
+    },
+    {
+     "tr": "Tarçın dışarı çıktı ve Mert'in kollarına koştu. Mert sana teşekkür etti.",
+     "en": [
+      "Tarçın is safe now.",
+      "Tarçın is safe, and Mert smiles.",
+      "Tarçın runs to Mert, and Mert thanks the hero."
+     ],
+     "enTr": [
+      "Tarçın şimdi güvende.",
+      "Tarçın güvende ve Mert gülümsüyor.",
+      "Tarçın Mert'e koşuyor ve Mert kahramana teşekkür ediyor."
+     ],
+     "emoji": "🐕",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman yine huzurlu. Tarçın yuvasında mışıl mışıl uyuyor, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the forest now.",
+      "The puppy sleeps at home, and Mert is happy too."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Ormanda herkes şimdi mutlu.",
+      "Yavru evinde uyuyor ve Mert de çok mutlu."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_museum_dark",
+   "emoji": "🔑",
+   "titleTr": "Müzenin Kayıp Anahtarı",
+   "titleEn": "The Museum's Lost Key",
+   "headlineEn": "HERO FINDS THE MUSEUM KEY!",
+   "headlineTr": "Kahraman müzenin anahtarını buldu!",
+   "scenes": [
+    {
+     "tr": "Gece müzedesin ve ışıklar söndü. Bekçi Dede Osman anahtarını kaybetti.",
+     "en": [
+      "The museum lights are off.",
+      "The museum is dark at night.",
+      "The museum lights are off, and the halls are very dark now."
+     ],
+     "enTr": [
+      "Müzenin ışıkları kapalı.",
+      "Müze gece karanlık.",
+      "Müzenin ışıkları kapalı ve salonlar şimdi çok karanlık."
+     ],
+     "emoji": "🏛️",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Osman Dede'nin anahtarı kayıp. Anahtar olmadan kapılar açılmıyor.",
+     "en": [
+      "The key is lost.",
+      "Old Osman has lost the key.",
+      "Old Osman has lost the museum key, and the doors are locked."
+     ],
+     "enTr": [
+      "Anahtar kayıp.",
+      "Yaşlı Osman anahtarı kaybetti.",
+      "Yaşlı Osman müzenin anahtarını kaybetti ve kapılar kilitli."
+     ],
+     "emoji": "🔑",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Müzenin içi çok karanlık ve kapılar kilitli. Anahtarı nasıl bulacaksın?",
+     "en": [
+      "The museum is dark.",
+      "The doors are locked and dark.",
+      "The museum is very dark, and all the doors are locked now."
+     ],
+     "enTr": [
+      "Müze karanlık.",
+      "Kapılar kilitli ve karanlık.",
+      "Müze çok karanlık ve bütün kapılar şimdi kilitli."
+     ],
+     "emoji": "🔦",
+     "kind": "NIGHT",
+     "problem": "DARK",
+     "successTr": "Anahtarı buldun! Kapılar açıldı."
+    },
+    {
+     "tr": "Anahtar bulundu ve kapılar açıldı. Osman Dede sana el sallıyor, teşekkür ediyor.",
+     "en": [
+      "The key is found.",
+      "The key is found, and the doors open.",
+      "The key is found, and the lights turn on again now."
+     ],
+     "enTr": [
+      "Anahtar bulundu.",
+      "Anahtar bulundu ve kapılar açılıyor.",
+      "Anahtar bulundu ve ışıklar şimdi yeniden yanıyor."
+     ],
+     "emoji": "🔑",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Müze yeniden parlak. Osman Dede ziyaretçilere kapıyı açıyor, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the museum now.",
+      "Old Osman smiles, and the museum is bright again."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Müzede herkes şimdi mutlu.",
+      "Yaşlı Osman gülümsüyor ve müze yeniden parlak."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_owl_forest",
+   "emoji": "🦉",
+   "titleTr": "Yuvasını Kaybeden Baykuş",
+   "titleEn": "The Owl Who Lost Its Nest",
+   "headlineEn": "HERO HELPS THE LITTLE OWL HOME!",
+   "headlineTr": "Kahraman küçük baykuşu yuvasına götürdü!",
+   "scenes": [
+    {
+     "tr": "Gece ormanındasın. Küçük bir baykuş ağlıyor, adı Pofu.",
+     "en": [
+      "A little owl is crying.",
+      "A little owl is crying in the forest.",
+      "A little owl is crying in the dark forest at night now."
+     ],
+     "enTr": [
+      "Küçük bir baykuş ağlıyor.",
+      "Küçük bir baykuş ormanda ağlıyor.",
+      "Gece karanlık ormanda küçük bir baykuş şimdi ağlıyor."
+     ],
+     "emoji": "🦉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Pofu'nun annesi yakında. Ama yuva karanlıkta kayboldu, Pofu korkuyor.",
+     "en": [
+      "The owl is scared.",
+      "Pofu's nest is lost in the dark.",
+      "Pofu's mother is near, but the nest is lost in the dark."
+     ],
+     "enTr": [
+      "Baykuş korkuyor.",
+      "Pofu'nun yuvası karanlıkta kayboldu.",
+      "Pofu'nun annesi yakında ama yuva karanlıkta kayboldu."
+     ],
+     "emoji": "🦉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman çok karanlık ve yuva nerede bilinmiyor. Pofu'nun yuvasını nasıl bulacaksın?",
+     "en": [
+      "The forest is very dark.",
+      "The nest is hidden in the dark.",
+      "The forest is very dark, and the nest is hard to find."
+     ],
+     "enTr": [
+      "Orman çok karanlık.",
+      "Yuva karanlıkta gizli.",
+      "Orman çok karanlık ve yuvayı bulmak çok zor."
+     ],
+     "emoji": "🌑",
+     "kind": "NIGHT",
+     "problem": "DARK",
+     "successTr": "Yuvayı buldun! Pofu annesinin yanına döndü."
+    },
+    {
+     "tr": "Pofu yuvasına döndü ve annesi onu kanatlarının altına aldı. Orman yeniden sakin.",
+     "en": [
+      "The owl is home now.",
+      "The owl is home with its mother now.",
+      "The owl is home, and its mother hugs it with her wings."
+     ],
+     "enTr": [
+      "Baykuş artık evinde.",
+      "Baykuş annesiyle evinde.",
+      "Baykuş evinde ve annesi onu kanatlarıyla sarıyor."
+     ],
+     "emoji": "🌲",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman sakin ve yıldızlar parlıyor. Sen de bu gece bir baykuş dostu oldun, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the forest tonight.",
+      "The stars shine, and everyone is happy in the forest."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Ormanda herkes bu gece mutlu.",
+      "Yıldızlar parlıyor ve ormanda herkes mutlu."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_runaway_horse",
+   "emoji": "🐴",
+   "titleTr": "Kaçan At",
+   "titleEn": "The Runaway Horse",
+   "headlineEn": "HERO CALMS THE SCARED HORSE!",
+   "headlineTr": "Kahraman korkmuş atı sakinleştirdi!",
+   "scenes": [
+    {
+     "tr": "Ormanın kenarında yürürken güzel bir at gördün. Adı Yıldız.",
+     "en": [
+      "A horse is here.",
+      "A brown horse is in the forest.",
+      "A brown horse named Yıldız is standing in the forest."
+     ],
+     "enTr": [
+      "Burada bir at var.",
+      "Ormanda kahverengi bir at var.",
+      "Adı Yıldız olan kahverengi bir at ormanda duruyor."
+     ],
+     "emoji": "🐴",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Yıldız'ın sahibi Deniz, ormanın kenarında onu bekliyor.",
+     "en": [
+      "Deniz is sad.",
+      "Deniz is waiting by the forest.",
+      "The horse is named Yıldız, and Deniz is waiting for her."
+     ],
+     "enTr": [
+      "Deniz üzgün.",
+      "Deniz ormanın kenarında bekliyor.",
+      "Atın adı Yıldız ve Deniz onu bekliyor."
+     ],
+     "emoji": "🐴",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Gök gürültüsü çaktı ve Yıldız korkup kaçtı! Onu nasıl sakinleştireceksin?",
+     "en": [
+      "The horse is scared.",
+      "The horse is scared of the thunder now.",
+      "The thunder is loud, and the horse runs away fast."
+     ],
+     "enTr": [
+      "At korkmuş.",
+      "At şimdi gök gürültüsünden çok korkmuş.",
+      "Gök gürültüsü yüksek ve at hızla kaçıyor."
+     ],
+     "emoji": "🐴",
+     "kind": "FOREST",
+     "problem": "SCARED_ANIMAL",
+     "successTr": "Atı sakinleştirdin! Artık güvende."
+    },
+    {
+     "tr": "Yavaşça yanına gittin ve başını okşadın. Yıldız sana yaklaştı, Deniz çok sevindi.",
+     "en": [
+      "The horse is calm.",
+      "The horse is calm and comes to you.",
+      "The horse is calm now, and Deniz comes to hug her horse."
+     ],
+     "enTr": [
+      "At sakin.",
+      "At sakin ve sana geliyor.",
+      "At artık sakin ve Deniz atına sarılmaya geliyor."
+     ],
+     "emoji": "🐴",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman yine huzurlu. Yıldız ve Deniz artık çok mutlu, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the forest now.",
+      "Everyone is happy, and the horse is safe with Deniz."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Ormanda herkes şimdi mutlu.",
+      "Herkes mutlu ve at Deniz'le birlikte güvende."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_baby_elephant",
+   "emoji": "🐘",
+   "titleTr": "Kayıp Yavru Fil",
+   "titleEn": "The Lost Baby Elephant",
+   "headlineEn": "HERO REUNITES THE BABY ELEPHANT!",
+   "headlineTr": "Kahraman yavru fili annesiyle buluşturdu!",
+   "scenes": [
+    {
+     "tr": "Parkta küçük bir fil ağlıyor. Adı Fındık ve annesini kaybetmiş.",
+     "en": [
+      "A baby elephant is crying.",
+      "A baby elephant is in the park.",
+      "A little baby elephant named Fındık is crying in the park."
+     ],
+     "enTr": [
+      "Küçük bir fil ağlıyor.",
+      "Parkta bir yavru fil var.",
+      "Adı Fındık olan küçük bir yavru fil parkta ağlıyor."
+     ],
+     "emoji": "🐘",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Fındık'ın annesi uzakta. Bekçi Selin de Fındık'a yardım etmek istiyor.",
+     "en": [
+      "The mother is far away.",
+      "Selin the guard wants to help.",
+      "Mother elephant is far, and Selin the guard wants to help."
+     ],
+     "enTr": [
+      "Anne uzakta.",
+      "Bekçi Selin yardım etmek istiyor.",
+      "Anne fil uzakta ve bekçi Selin yardım etmek istiyor."
+     ],
+     "emoji": "🐘",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Yakınlarda bir balon patladı ve Fındık çok korktu. Onu nasıl sakinleştireceksin?",
+     "en": [
+      "The elephant is scared.",
+      "The elephant is scared of the loud noise.",
+      "A balloon pops, and the little elephant is shaking now."
+     ],
+     "enTr": [
+      "Fil korkmuş.",
+      "Fil yüksek sesten çok korkmuş.",
+      "Bir balon patlar ve küçük fil şimdi titriyor."
+     ],
+     "emoji": "🐘",
+     "kind": "PARK",
+     "problem": "SCARED_ANIMAL",
+     "successTr": "Fili sakinleştirdin! Artık güvende."
+    },
+    {
+     "tr": "Fındık sakince seninle yürüdü. Annesi onu uzun hortumuyla sevdi.",
+     "en": [
+      "The baby is calm.",
+      "The baby elephant is with its mother.",
+      "The baby walks with you, and its mother hugs it gently."
+     ],
+     "enTr": [
+      "Yavru fil sakin.",
+      "Yavru fil annesiyle birlikte.",
+      "Yavru fil seninle yürür ve annesi onu nazikçe sarılır."
+     ],
+     "emoji": "🐘",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Park yine güzel. Fındık ve annesi artık birlikte, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the park now.",
+      "Everyone is happy, and the elephants are together again."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Parkta herkes şimdi mutlu.",
+      "Herkes mutlu ve filler yeniden birlikte."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_bear_cub",
+   "emoji": "🐻",
+   "titleTr": "Kovuktaki Yavru Ayı",
+   "titleEn": "The Bear Cub in the Hollow",
+   "headlineEn": "HERO SAVES THE LITTLE BEAR!",
+   "headlineTr": "Kahraman küçük ayıyı kurtardı!",
+   "scenes": [
+    {
+     "tr": "Ormanda bir yavru ayının sesini duydun. Adı Tombik.",
+     "en": [
+      "A bear cub is crying.",
+      "A little bear cub is in the forest.",
+      "A small brown bear cub named Tombik is crying in the forest."
+     ],
+     "enTr": [
+      "Bir yavru ayı ağlıyor.",
+      "Ormanda küçük bir yavru ayı var.",
+      "Adı Tombik olan küçük kahverengi bir yavru ayı ormanda ağlıyor."
+     ],
+     "emoji": "🐻",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Annesi Nur, kovuğun önünde çok endişeli bekliyor.",
+     "en": [
+      "The mother bear is sad.",
+      "Mother bear is at the tree now.",
+      "Tombik's mother, Nur, is waiting for him near the tree."
+     ],
+     "enTr": [
+      "Anne ayı üzgün.",
+      "Anne ayı şimdi ağacın yanında.",
+      "Tombik'in annesi Nur, onu ağacın yanında bekliyor."
+     ],
+     "emoji": "🐻",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Tombik kovuğa sıkıştı, çıkamıyor ve çok korkuyor. Onu nasıl sakinleştireceksin?",
+     "en": [
+      "The bear cub is stuck.",
+      "The bear cub is stuck in the tree.",
+      "The bear is stuck in a hollow tree and cries."
+     ],
+     "enTr": [
+      "Yavru ayı sıkışmış.",
+      "Yavru ayı ağaçta sıkışmış.",
+      "Ayı içi boş bir ağaca sıkışmış ve ağlıyor."
+     ],
+     "emoji": "🐻",
+     "kind": "FOREST",
+     "problem": "SCARED_ANIMAL",
+     "successTr": "Yavru ayıyı kurtardın! Artık güvende."
+    },
+    {
+     "tr": "Tombik sana sarıldı ve annesinin yanına koştu. Nur sana minnetle baktı.",
+     "en": [
+      "The bear cub is safe.",
+      "The bear cub runs to its mother.",
+      "The bear cub hugs you, and its mother says thank you."
+     ],
+     "enTr": [
+      "Yavru ayı güvende.",
+      "Yavru ayı annesine koşuyor.",
+      "Yavru ayı sana sarılıyor ve annesi teşekkür ediyor."
+     ],
+     "emoji": "🐻",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Orman yine sakin. Tombik ve annesi çok mutlu, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the forest now.",
+      "Everyone is happy, and the bears are together again."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Ormanda herkes şimdi mutlu.",
+      "Herkes mutlu ve ayılar yeniden birlikte."
+     ],
+     "emoji": "🎉",
+     "kind": "FOREST",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_storm_dog",
+   "emoji": "🐕",
+   "titleTr": "Fırtınadaki Köpek",
+   "titleEn": "The Dog in the Storm",
+   "headlineEn": "HERO HELPS THE STORM DOG!",
+   "headlineTr": "Kahraman fırtınadaki köpeğe yardım etti!",
+   "scenes": [
+    {
+     "tr": "Gece yağmur yağıyor. Sokakta Boncuk adında bir köpek var.",
+     "en": [
+      "It is a rainy night.",
+      "A small dog is hiding in the rain.",
+      "A dog named Boncuk is hiding under a car at night."
+     ],
+     "enTr": [
+      "Yağmurlu bir gece.",
+      "Küçük bir köpek yağmurda saklanıyor.",
+      "Boncuk adında bir köpek gece arabanın altına saklanmış."
+     ],
+     "emoji": "🐕",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Sahibi Ali, Boncuk'u evin kapısında çağırıyor ama ortada yok.",
+     "en": [
+      "Ali is calling the dog.",
+      "Ali is calling for Boncuk at the door.",
+      "Ali is calling Boncuk, but the dog is not at the door."
+     ],
+     "enTr": [
+      "Ali köpeği çağırıyor.",
+      "Ali kapıda Boncuk'u çağırıyor.",
+      "Ali Boncuk'u çağırıyor ama köpek kapıda yok."
+     ],
+     "emoji": "🐕",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Gök gürültüsü bir anda çaktı ve Boncuk arabanın altına girdi. Onu nasıl sakinleştireceksin?",
+     "en": [
+      "The dog is scared.",
+      "The dog is hiding under the car.",
+      "Thunder is loud, and the dog is shaking under the car."
+     ],
+     "enTr": [
+      "Köpek korkmuş.",
+      "Köpek arabanın altında saklanıyor.",
+      "Gök gürültüsü yüksek ve köpek arabanın altında titriyor."
+     ],
+     "emoji": "🐕",
+     "kind": "NIGHT",
+     "problem": "SCARED_ANIMAL",
+     "successTr": "Boncuğu sakinleştirdin! Artık güvende."
+    },
+    {
+     "tr": "Yavaşça yaklaştın ve sıcak bir battaniye serdin. Boncuk kuyruğunu salladı.",
+     "en": [
+      "The dog is calm.",
+      "The dog comes out from under the car.",
+      "The dog wags its tail and comes to you now."
+     ],
+     "enTr": [
+      "Köpek sakin.",
+      "Köpek arabanın altından çıkıyor.",
+      "Köpek kuyruğunu sallıyor ve şimdi sana geliyor."
+     ],
+     "emoji": "🐕",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Yağmur durdu, gece sakin. Boncuk ve Ali artık evde, kahraman!",
+     "en": [
+      "Everyone is safe.",
+      "Everyone is safe at home tonight.",
+      "Everyone is safe, and the dog is warm at home tonight."
+     ],
+     "enTr": [
+      "Herkes güvende.",
+      "Herkes bu gece evde güvende.",
+      "Herkes güvende ve köpek bu gece evde sıcacık."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_lion_thorn",
+   "emoji": "🦁",
+   "titleTr": "Patisindeki Diken",
+   "titleEn": "The Thorn in the Lion's Paw",
+   "headlineEn": "HERO PULLS THE THORN OUT!",
+   "headlineTr": "Kahraman dikeni çıkarıp aslanı rahatlattı!",
+   "scenes": [
+    {
+     "tr": "Hayvanat bahçesinde bir aslanın üzgün sesini duydun. Adı Arslan.",
+     "en": [
+      "A lion is here.",
+      "A big lion is in the zoo.",
+      "A big lion named Arslan is sad in the zoo."
+     ],
+     "enTr": [
+      "Burada bir aslan var.",
+      "Hayvanat bahçesinde büyük bir aslan var.",
+      "Adı Arslan olan büyük bir aslan hayvanat bahçesinde üzgün."
+     ],
+     "emoji": "🦁",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Bakıcı Mert aslanın yanında endişeyle duruyor. Aslan ayağını yere basamıyor.",
+     "en": [
+      "Mert is worried.",
+      "Mert the keeper is worried about the lion.",
+      "Mert the keeper is worried, and the lion cannot walk well."
+     ],
+     "enTr": [
+      "Mert endişeli.",
+      "Bakıcı Mert aslan için endişeli.",
+      "Bakıcı Mert endişeli ve aslan iyi yürüyemiyor."
+     ],
+     "emoji": "🦁",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Aslanın patisine bir diken batmış ve korkuyor. Onu nasıl sakinleştireceksin?",
+     "en": [
+      "The lion is scared.",
+      "The lion has a thorn in its paw.",
+      "The lion has a thorn in its paw and feels scared."
+     ],
+     "enTr": [
+      "Aslan korkmuş.",
+      "Aslanın patisinde diken var.",
+      "Aslanın patisinde bir diken var ve korkuyor."
+     ],
+     "emoji": "🦁",
+     "kind": "PARK",
+     "problem": "SCARED_ANIMAL",
+     "successTr": "Dikeni çıkardın! Aslan artık rahat."
+    },
+    {
+     "tr": "Aslan dikkatli oldu ve patisini sana uzattı. Mert gülümsedi.",
+     "en": [
+      "The lion is calm.",
+      "The lion gives you its paw now.",
+      "The lion gives you its paw, and Mert smiles at you."
+     ],
+     "enTr": [
+      "Aslan sakin.",
+      "Aslan şimdi patisini sana veriyor.",
+      "Aslan patisini sana veriyor ve Mert sana gülümsüyor."
+     ],
+     "emoji": "🦁",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Hayvanat bahçesi neşeli. Aslan, Mert ve sen artık dostsunuz, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy at the zoo now.",
+      "Everyone is happy, and the lion is a friend now."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Hayvanat bahçesinde herkes şimdi mutlu.",
+      "Herkes mutlu ve aslan artık bir dost."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_dolphin_net",
+   "emoji": "🐬",
+   "titleTr": "Ağa Takılan Yunus",
+   "titleEn": "The Dolphin in the Net",
+   "headlineEn": "HERO FREES THE DOLPHIN!",
+   "headlineTr": "Kahraman yunusu ağdan kurtardı!",
+   "scenes": [
+    {
+     "tr": "Limanda bir yunus yüzüyor. Adı Dalga ve çok neşeli.",
+     "en": [
+      "A dolphin is here.",
+      "A friendly dolphin is in the harbor.",
+      "A friendly dolphin named Dalga is swimming in the harbor."
+     ],
+     "enTr": [
+      "Burada bir yunus var.",
+      "Limanda neşeli bir yunus var.",
+      "Adı Dalga olan neşeli bir yunus limanda yüzüyor."
+     ],
+     "emoji": "🐬",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Liman işçisi Kerem yunusu görüyor. Yardım için sana bakıyor.",
+     "en": [
+      "Kerem is watching.",
+      "Kerem the worker is looking at the dolphin.",
+      "Kerem the worker is worried, and he looks at you for help."
+     ],
+     "enTr": [
+      "Kerem izliyor.",
+      "İşçi Kerem yunusa bakıyor.",
+      "İşçi Kerem endişeli ve yardım için sana bakıyor."
+     ],
+     "emoji": "🐬",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Yunus bir ağa dolanmış ve çok korkuyor. Onu nasıl kurtaracaksın?",
+     "en": [
+      "The dolphin is scared.",
+      "The dolphin is caught in a net.",
+      "The dolphin is caught in a net and feels scared."
+     ],
+     "enTr": [
+      "Yunus korkmuş.",
+      "Yunus bir ağa takılmış.",
+      "Yunus bir ağa takılmış ve korkuyor."
+     ],
+     "emoji": "🐬",
+     "kind": "CITY",
+     "problem": "SCARED_ANIMAL",
+     "successTr": "Yunusu kurtardın! Artık denizde özgür."
+    },
+    {
+     "tr": "Yunus suya sıçradı ve sana neşeyle baktı. Kerem de çok sevindi.",
+     "en": [
+      "The dolphin is free.",
+      "The dolphin jumps in the water now.",
+      "The dolphin jumps happily, and Kerem claps his hands."
+     ],
+     "enTr": [
+      "Yunus özgür.",
+      "Yunus şimdi suya atlıyor.",
+      "Yunus mutlu bir şekilde zıplıyor ve Kerem el çırpıyor."
+     ],
+     "emoji": "🐬",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Liman yine huzurlu. Dalga ve Kerem, sen sayesinde mutlular, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy at the harbor now.",
+      "Everyone is happy, and the dolphin swims free again."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Limanda herkes şimdi mutlu.",
+      "Herkes mutlu ve yunus yeniden özgürce yüzüyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_plane_pirate",
+   "emoji": "🏴‍☠️",
+   "titleTr": "Uçağı Kaçıran Korsan",
+   "titleEn": "The Pirate Who Took the Plane",
+   "headlineEn": "HERO STOPS THE PIRATE PLANE!",
+   "headlineTr": "Kahraman korsanı durdurdu, uçak güvende!",
+   "scenes": [
+    {
+     "tr": "Havaalanında büyük bir uçak hazır. Pilot Ece, yolcuları nazikçe karşılıyor.",
+     "en": [
+      "A big plane is ready.",
+      "A big plane is ready at the airport.",
+      "A big plane is ready, and the pilot Ece smiles at passengers."
+     ],
+     "enTr": [
+      "Büyük bir uçak hazır.",
+      "Havaalanında büyük bir uçak hazır.",
+      "Büyük bir uçak hazır ve pilot Ece yolculara gülümsüyor."
+     ],
+     "emoji": "✈️",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Korsan Kaptan Kanca uçağa gizlice bindi. Yolcuların güvenliği senin elinde.",
+     "en": [
+      "Captain Kanca is here.",
+      "Pirate Captain Kanca is on the plane.",
+      "Pirate Captain Kanca sneaks onto the plane, and the passengers are worried."
+     ],
+     "enTr": [
+      "Kaptan Kanca burada.",
+      "Korsan Kaptan Kanca uçakta.",
+      "Korsan Kaptan Kanca uçağa gizlice biniyor ve yolcular endişeli."
+     ],
+     "emoji": "🏴‍☠️",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Kanca uçağın kumandasını tutuyor ve uçağı yanlış yöne çekiyor. Onu nasıl durduracaksın?",
+     "en": [
+      "The pirate is bad.",
+      "The pirate is steering the plane now.",
+      "The pirate is steering the plane, and the passengers are scared."
+     ],
+     "enTr": [
+      "Korsan kötü.",
+      "Korsan şimdi uçağı yönetiyor.",
+      "Korsan uçağı yönetiyor ve yolcular korkmuş."
+     ],
+     "emoji": "🏴‍☠️",
+     "kind": "CITY",
+     "problem": "VILLAIN",
+     "successTr": "Kaptan Kanca'yı durdurdun! Yolcular güvende."
+    },
+    {
+     "tr": "Kanca pes etti ve kumandayı bıraktı. Pilot Ece uçağı güvenle indirdi.",
+     "en": [
+      "The pirate stops now.",
+      "The pirate gives up and leaves the controls.",
+      "The pirate gives up, and the pilot lands the plane safely."
+     ],
+     "enTr": [
+      "Korsan durdu.",
+      "Korsan pes edip kumandayı bırakıyor.",
+      "Korsan pes ediyor ve pilot uçağı güvenle indiriyor."
+     ],
+     "emoji": "✈️",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Uçak güvenle indi. Yolcular alkışladı, sen de süper kahramansın!",
+     "en": [
+      "Everyone is safe.",
+      "Everyone is safe at the airport now.",
+      "Everyone is safe, and the passengers clap for the pilot."
+     ],
+     "enTr": [
+      "Herkes güvende.",
+      "Havaalanında herkes şimdi güvende.",
+      "Herkes güvende ve yolcular pilot için alkışlıyor."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_robot_bank",
+   "emoji": "🤖",
+   "titleTr": "Bankayı Soyan Robot",
+   "titleEn": "The Robot at the Bank",
+   "headlineEn": "HERO STOPS THE BANK ROBOT!",
+   "headlineTr": "Kahraman banka robotunu durdurdu!",
+   "scenes": [
+    {
+     "tr": "Şehir merkezinde büyük bir banka var. Güvenlik görevlisi Hüseyin kapıda nöbet tutuyor.",
+     "en": [
+      "The bank is open.",
+      "The bank is open in the city now.",
+      "The bank is open, and the guard Hüseyin stands at the door."
+     ],
+     "enTr": [
+      "Banka açık.",
+      "Şehirdeki banka şimdi açık.",
+      "Banka açık ve görevli Hüseyin kapıda duruyor."
+     ],
+     "emoji": "🏦",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Tıkır adında kötü bir robot, bankadan para çalmak için gizlice dolaşıyor.",
+     "en": [
+      "A robot is sneaking.",
+      "A robot is sneaking near the bank.",
+      "A robot named Tıkır is sneaking near the bank to steal money."
+     ],
+     "enTr": [
+      "Bir robot gizlice dolaşıyor.",
+      "Bir robot bankanın yanında gizlice dolaşıyor.",
+      "Tıkır adında bir robot, bankadan para çalmak için gizlice dolaşıyor."
+     ],
+     "emoji": "🤖",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Robot kasanın kapısını zorluyor ve kırmızı ışıklar yanıp sönüyor. Kötü robotu nasıl durduracaksın?",
+     "en": [
+      "The robot is bad.",
+      "The robot is pushing the vault door.",
+      "The robot is pushing the vault door, and red lights are flashing."
+     ],
+     "enTr": [
+      "Robot kötü.",
+      "Robot kasanın kapısını zorluyor.",
+      "Robot kasanın kapısını zorluyor ve kırmızı ışıklar yanıp sönüyor."
+     ],
+     "emoji": "🤖",
+     "kind": "CITY",
+     "problem": "VILLAIN",
+     "successTr": "Robotu durdurdun! Para güvende."
+    },
+    {
+     "tr": "Tıkır durdu ve yavaşça kapandı. Hüseyin gülerek sana teşekkür etti.",
+     "en": [
+      "The robot stops now.",
+      "The robot turns off and stops moving.",
+      "The robot turns off, and Hüseyin thanks you with a smile."
+     ],
+     "enTr": [
+      "Robot durdu.",
+      "Robot kapanıyor ve hareket etmiyor.",
+      "Robot kapanıyor ve Hüseyin gülerek sana teşekkür ediyor."
+     ],
+     "emoji": "🤖",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Banka güvende, para yerinde. Sen şehrin en iyi kahramanısın!",
+     "en": [
+      "Everyone is safe.",
+      "The bank is safe and everyone is happy.",
+      "The bank is safe, and everyone is happy with you now."
+     ],
+     "enTr": [
+      "Herkes güvende.",
+      "Banka güvende ve herkes mutlu.",
+      "Banka güvende ve herkes şimdi senin sayende mutlu."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_park_bully",
+   "emoji": "😤",
+   "titleTr": "Kabadayı Yiğit",
+   "titleEn": "The Park Bully",
+   "headlineEn": "HERO MAKES A NEW FRIEND!",
+   "headlineTr": "Kahraman kabadayıyla arkadaş oldu!",
+   "scenes": [
+    {
+     "tr": "Parkta çocuklar top oynuyor. Ama Yiğit gelip topları almaya çalışıyor.",
+     "en": [
+      "Children are playing ball.",
+      "Children are playing in the park now.",
+      "Children are playing ball, and a boy named Yiğit comes near."
+     ],
+     "enTr": [
+      "Çocuklar top oynuyor.",
+      "Çocuklar şimdi parkta oynuyor.",
+      "Çocuklar top oynuyor ve Yiğit adında bir çocuk yaklaşıyor."
+     ],
+     "emoji": "⚽",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Yiğit küçük çocukların toplarını alıyor. Küçük Ela üzgün üzgün bakıyor.",
+     "en": [
+      "Yiğit is taking balls.",
+      "Yiğit takes the little kids' balls.",
+      "Yiğit takes the balls, and little Ela looks very sad."
+     ],
+     "enTr": [
+      "Yiğit toplar alıyor.",
+      "Yiğit küçük çocukların toplarını alıyor.",
+      "Yiğit topları alıyor ve küçük Ela çok üzgün bakıyor."
+     ],
+     "emoji": "😤",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Yiğit topu alıp kaçıyor. Onu nasıl durduracaksın?",
+     "en": [
+      "The bully is mean.",
+      "The boy runs away with the ball.",
+      "The boy takes the ball and runs away from the children."
+     ],
+     "enTr": [
+      "Kabadayı kötü.",
+      "Çocuk topla kaçıyor.",
+      "Çocuk topu alıyor ve çocuklardan uzaklaşıp kaçıyor."
+     ],
+     "emoji": "😤",
+     "kind": "PARK",
+     "problem": "VILLAIN",
+     "successTr": "Yiğit'i durdurdun! Top artık güvende."
+    },
+    {
+     "tr": "Yiğit durdu, özür diledi ve topu Ela'ya geri verdi.",
+     "en": [
+      "Yiğit says sorry.",
+      "Yiğit says sorry to Ela now.",
+      "Yiğit says sorry to Ela and gives the ball back."
+     ],
+     "enTr": [
+      "Yiğit özür diliyor.",
+      "Yiğit şimdi Ela'dan özür diliyor.",
+      "Yiğit Ela'dan özür diliyor ve topu geri veriyor."
+     ],
+     "emoji": "⚽",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Park yine neşeli. Yiğit artık Ela'nın arkadaşı, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "Everyone is happy in the park now.",
+      "Everyone is happy, and Yiğit is now a good friend."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Parkta herkes şimdi mutlu.",
+      "Herkes mutlu ve Yiğit artık iyi bir arkadaş."
+     ],
+     "emoji": "🎉",
+     "kind": "PARK",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_pirate_ship",
+   "emoji": "🏴‍☠️",
+   "titleTr": "Köyün Hazinesi",
+   "titleEn": "The Village Treasure",
+   "headlineEn": "HERO SAVES THE VILLAGE TREASURE!",
+   "headlineTr": "Kahraman köyün hazinesini geri getirdi!",
+   "scenes": [
+    {
+     "tr": "Gece köyün sahili sessiz. Balıkçı Sena denize bakıyor.",
+     "en": [
+      "The night is quiet.",
+      "The village is quiet at night.",
+      "The village is quiet, and fisher Sena looks at the sea."
+     ],
+     "enTr": [
+      "Gece sessiz.",
+      "Köy gece sessiz.",
+      "Köy sessiz ve balıkçı Sena denize bakıyor."
+     ],
+     "emoji": "🌙",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Korsan Kara Sakal'ın gemisi köye yaklaşıyor. Sena korkmadan izliyor.",
+     "en": [
+      "A pirate ship is here.",
+      "A pirate ship is near the village.",
+      "The pirate captain Kara Sakal is coming to the village."
+     ],
+     "enTr": [
+      "Korsan gemisi burada.",
+      "Korsan gemisi köyün yakınında.",
+      "Korsan kaptanı Kara Sakal köye doğru geliyor."
+     ],
+     "emoji": "🚢",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Korsan Kara Sakal köyün hazine sandığını çalıyor. Onu nasıl durduracaksın?",
+     "en": [
+      "The pirate takes gold.",
+      "The pirate is taking the village treasure now.",
+      "The pirate is taking the village treasure, and the boxes are heavy."
+     ],
+     "enTr": [
+      "Korsan altın alıyor.",
+      "Korsan şimdi köyün hazinesini alıyor.",
+      "Korsan köyün hazinesini alıyor ve sandıklar çok ağır."
+     ],
+     "emoji": "🏴‍☠️",
+     "kind": "NIGHT",
+     "problem": "VILLAIN",
+     "successTr": "Korsanı durdurdun! Hazine köyde kaldı."
+    },
+    {
+     "tr": "Korsanlar hazineyi bırakıp kaçtı. Hazine köye geri döndü.",
+     "en": [
+      "The treasure is back.",
+      "The pirates drop the treasure and run away.",
+      "The pirates drop the treasure, and the village gets it back."
+     ],
+     "enTr": [
+      "Hazine geri döndü.",
+      "Korsanlar hazineyi bırakıp kaçıyor.",
+      "Korsanlar hazineyi bırakıyor ve köy onu geri alıyor."
+     ],
+     "emoji": "💰",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Köy gece yine huzurlu. Sena ve köylüler sana teşekkür ediyor, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "The village is happy again tonight.",
+      "Everyone is happy, and the village thanks you tonight."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Köy bu gece yeniden mutlu.",
+      "Herkes mutlu ve köy bu gece sana teşekkür ediyor."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_freeze_villain",
+   "emoji": "🥶",
+   "titleTr": "Şehri Dondurmak İsteyen Buz Adam",
+   "titleEn": "The Man Who Wanted to Freeze the City",
+   "headlineEn": "HERO MELTS THE ICE MAN!",
+   "headlineTr": "Kahraman Buz Adam'ı eritti ve şehri ısıttı!",
+   "scenes": [
+    {
+     "tr": "Şehirde güneşli bir gün. Dondurmacı Derya çocuklara dondurma satıyor.",
+     "en": [
+      "It is a sunny day.",
+      "Children are eating ice cream today.",
+      "Seller Derya sells ice cream to children in the sunny city."
+     ],
+     "enTr": [
+      "Hava güneşli.",
+      "Çocuklar bugün dondurma yiyor.",
+      "Dondurmacı Derya güneşli şehirde çocuklara dondurma satıyor."
+     ],
+     "emoji": "🍦",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Buz Adam adında bir kötü adam şehri dondurmak istiyor. Sen onu izliyorsun.",
+     "en": [
+      "Ice Man is near.",
+      "Ice Man wants to freeze the city.",
+      "Ice Man, named Buz Adam, wants to freeze the whole city."
+     ],
+     "enTr": [
+      "Buz Adam yakında.",
+      "Buz Adam şehri dondurmak istiyor.",
+      "Buz Adam adında biri tüm şehri dondurmak istiyor."
+     ],
+     "emoji": "🥶",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Buz Adam soğuk bir bulut gönderdi ve şehir donmaya başladı. Kötü adamı nasıl durduracaksın?",
+     "en": [
+      "The city is cold.",
+      "The city is getting very cold now.",
+      "A cold cloud comes, and the city starts to freeze."
+     ],
+     "enTr": [
+      "Şehir soğuk.",
+      "Şehir şimdi çok soğuyor.",
+      "Soğuk bir bulut geliyor ve şehir donmaya başlıyor."
+     ],
+     "emoji": "🥶",
+     "kind": "CITY",
+     "problem": "VILLAIN",
+     "successTr": "Buz Adam'ı durdurdun! Şehir yine sıcacık."
+    },
+    {
+     "tr": "Buz Adam'ın bulutu dağıldı ve kalbi ısındı. Güneş yeniden parladı.",
+     "en": [
+      "The cloud is gone.",
+      "The sun is shining again now.",
+      "The cloud is gone, and Ice Man smiles at the sun."
+     ],
+     "enTr": [
+      "Bulut gitti.",
+      "Güneş yeniden parlıyor.",
+      "Bulut gitti ve Buz Adam güneşe gülümsüyor."
+     ],
+     "emoji": "☀️",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Şehir yine sıcacık. Dondurmacı Derya ve Buz Adam dost oldu, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "The city is warm and happy again.",
+      "Everyone is happy, and Ice Man is now a friend."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Şehir yine sıcak ve mutlu.",
+      "Herkes mutlu ve Buz Adam artık bir arkadaş."
+     ],
+     "emoji": "🎉",
+     "kind": "CITY",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  },
+  {
+   "id": "r_port_smugglers",
+   "emoji": "🦹",
+   "titleTr": "Limandaki Kaçakçılar",
+   "titleEn": "The Port Smugglers",
+   "headlineEn": "HERO SAVES THE RARE BIRDS!",
+   "headlineTr": "Kahraman nadir kuşları kurtardı!",
+   "scenes": [
+    {
+     "tr": "Gece oldu ve liman sessiz. Kuş bakıcısı Nazlı, kafeslerin yanında bekliyor.",
+     "en": [
+      "It is night now.",
+      "Nazlı is near the birdcages at night.",
+      "Nazlı, a bird keeper, waits near the cages in the dark port."
+     ],
+     "enTr": [
+      "Gece oldu.",
+      "Nazlı gece kuş kafeslerinin yanında.",
+      "Kuş bakıcısı Nazlı, karanlık limanda kafeslerin yanında bekliyor."
+     ],
+     "emoji": "🐦",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Kaçakçılar Tilki Cemal ve Kel Mahmut, kuşları çalmak için gizlice geliyor.",
+     "en": [
+      "Two smugglers are here.",
+      "Two smugglers are sneaking to the birdcages.",
+      "Cemal and Mahmut, two smugglers, want to steal the rare birds."
+     ],
+     "enTr": [
+      "İki kaçakçı burada.",
+      "İki kaçakçı kafeslere gizlice yaklaşıyor.",
+      "Cemal ve Mahmut, iki kaçakçı, nadir kuşları çalmak istiyor."
+     ],
+     "emoji": "🦹",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Kaçakçılar kafesi açıp kuşları çuvala koymaya başladı. Kötü kaçakçıları nasıl durduracaksın?",
+     "en": [
+      "The smugglers are bad.",
+      "The smugglers are taking the birds now.",
+      "The smugglers open the cage and put the birds in a sack."
+     ],
+     "enTr": [
+      "Kaçakçılar kötü.",
+      "Kaçakçılar şimdi kuşları alıyor.",
+      "Kaçakçılar kafesi açıyor ve kuşları bir çuvala koyuyor."
+     ],
+     "emoji": "🦹",
+     "kind": "NIGHT",
+     "problem": "VILLAIN",
+     "successTr": "Kaçakçıları durdurdun! Kuşlar artık güvende."
+    },
+    {
+     "tr": "Kaçakçılar yakalandı ve kuşlar kafeslerine geri döndü. Nazlı çok sevindi.",
+     "en": [
+      "The birds are back.",
+      "The birds fly back to their cages.",
+      "The smugglers are caught, and the birds go back to their cages."
+     ],
+     "enTr": [
+      "Kuşlar geri döndü.",
+      "Kuşlar kafeslerine geri uçuyor.",
+      "Kaçakçılar yakalandı ve kuşlar kafeslerine geri dönüyor."
+     ],
+     "emoji": "🐦",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    },
+    {
+     "tr": "Liman yine sakin. Kuşlar ve Nazlı sana çok teşekkür ediyor, kahraman!",
+     "en": [
+      "Everyone is happy.",
+      "The birds are happy in the port now.",
+      "Everyone is happy, and the birds sing for you tonight."
+     ],
+     "enTr": [
+      "Herkes mutlu.",
+      "Limanda kuşlar şimdi mutlu.",
+      "Herkes mutlu ve kuşlar bu gece senin için şarkı söylüyor."
+     ],
+     "emoji": "🎉",
+     "kind": "NIGHT",
+     "problem": null,
+     "successTr": null
+    }
+   ]
+  }
+ ]
+}
