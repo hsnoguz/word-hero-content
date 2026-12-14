@@ -4,6 +4,7 @@
   {
    "id": "lab_cat_tree",
    "emoji": "🐱",
+   "rescued": "🐱",
    "titleTr": "Ağaçtaki Kedi",
    "titleEn": "The Cat in the Tree",
    "headlineEn": "HERO SAVES A LITTLE CAT!",
@@ -99,6 +100,7 @@
   {
    "id": "lab_dog_river",
    "emoji": "🐶",
+   "rescued": "🐶",
    "titleTr": "Nehrin Karşısındaki Köpek",
    "titleEn": "The Puppy and the River",
    "headlineEn": "HERO SAVES THE LITTLE PUPPY!",
@@ -194,6 +196,7 @@
   {
    "id": "lab_bag_thief",
    "emoji": "👜",
+   "rescued": "👜",
    "titleTr": "Çanta Hırsızı",
    "titleEn": "The Bag Thief",
    "headlineEn": "HERO CATCHES THE BAG THIEF!",
@@ -248,6 +251,7 @@
      "emoji": "🦹",
      "kind": "CITY",
      "problem": "CHASE",
+     "actor": "thief",
      "successTr": "Hırsızı yakaladın! Çanta artık güvende."
     },
     {
@@ -289,6 +293,7 @@
   {
    "id": "r_kite_roof",
    "emoji": "🪁",
+   "rescued": "👧",
    "titleTr": "Çatıdaki Uçurtma",
    "titleEn": "The Kite on the Roof",
    "headlineEn": "HERO SAVES ECE FROM THE ROOF!",
@@ -384,6 +389,7 @@
   {
    "id": "r_bird_nest",
    "emoji": "🐦",
+   "rescued": "🐦",
    "titleTr": "Düşen Yavru Kuş",
    "titleEn": "The Fallen Baby Bird",
    "headlineEn": "HERO HELPS THE LITTLE BIRD HOME!",
@@ -479,6 +485,7 @@
   {
    "id": "r_goat_cliff",
    "emoji": "🐐",
+   "rescued": "🐐",
    "titleTr": "Dağdaki Keçi Yavrusu",
    "titleEn": "The Baby Goat on the Cliff",
    "headlineEn": "HERO SAVES THE BABY GOAT!",
@@ -574,6 +581,7 @@
   {
    "id": "r_ferris_wheel",
    "emoji": "🎡",
+   "rescued": "👧",
    "titleTr": "Dönme Dolapta Selin",
    "titleEn": "Selin on the Ferris Wheel",
    "headlineEn": "HERO SAVES SELIN FROM THE HIGH WHEEL!",
@@ -669,6 +677,7 @@
   {
    "id": "r_balloon_child",
    "emoji": "🎈",
+   "rescued": "🎈",
    "titleTr": "Direğe Takılan Balon",
    "titleEn": "The Balloon on the Pole",
    "headlineEn": "HERO FREES THE BLUE BALLOON!",
@@ -764,6 +773,7 @@
   {
    "id": "r_window_kitten",
    "emoji": "🐈",
+   "rescued": "🐈",
    "titleTr": "Pencerede Yavru Kedi",
    "titleEn": "The Kitten at the Window",
    "headlineEn": "HERO RESCUES LIMON THE KITTEN!",
@@ -859,6 +869,7 @@
   {
    "id": "r_sinking_ship",
    "emoji": "🚢",
+   "rescued": "👨‍✈️",
    "titleTr": "Batmak Üzere Olan Gemi",
    "titleEn": "The Sinking Ship",
    "headlineEn": "HERO SAVES THE CAPTAIN AT SEA!",
@@ -954,6 +965,7 @@
   {
    "id": "r_duck_lake",
    "emoji": "🦆",
+   "rescued": "🦆",
    "titleTr": "Gölde Mahsur Ördekler",
    "titleEn": "The Ducklings on the Lake",
    "headlineEn": "HERO SAVES THE LITTLE DUCKS!",
@@ -1049,6 +1061,7 @@
   {
    "id": "r_fisher_storm",
    "emoji": "⛵",
+   "rescued": "🧔",
    "titleTr": "Fırtınadaki Balıkçı",
    "titleEn": "The Fisherman in the Storm",
    "headlineEn": "HERO SAVES THE FISHERMAN AT NIGHT!",
@@ -1144,6 +1157,7 @@
   {
    "id": "r_island_kids",
    "emoji": "🌴",
+   "rescued": "🧒",
    "titleTr": "Ormandaki Ada",
    "titleEn": "The Kids on the Island",
    "headlineEn": "HERO SAVES TWO KIDS ON AN ISLAND!",
@@ -1239,6 +1253,7 @@
   {
    "id": "r_ball_river",
    "emoji": "⚽",
+   "rescued": "⚽",
    "titleTr": "Nehre Kaçan Top",
    "titleEn": "The Ball in the River",
    "headlineEn": "HERO SAVES TONTON THE BALL!",
@@ -1334,6 +1349,7 @@
   {
    "id": "r_flood_village",
    "emoji": "🏠",
+   "rescued": "👨‍👩‍👧",
    "titleTr": "Sular Basan Sokak",
    "titleEn": "The Flooded Street",
    "headlineEn": "HERO SAVES THE FAMILY FROM THE FLOOD!",
@@ -1429,6 +1445,7 @@
   {
    "id": "r_bike_thief",
    "emoji": "🚲",
+   "rescued": "🚲",
    "titleTr": "Çalınan Bisiklet",
    "titleEn": "The Stolen Bike",
    "headlineEn": "HERO CATCHES THE BIKE THIEF!",
@@ -1483,6 +1500,7 @@
      "emoji": "🦹",
      "kind": "CITY",
      "problem": "CHASE",
+     "actor": "thief",
      "successTr": "Hırsızı yakaladın! Bisiklet Deniz'e geri döndü."
     },
     {
@@ -1524,6 +1542,7 @@
   {
    "id": "r_runaway_bus",
    "emoji": "🚌",
+   "rescued": "👴",
    "titleTr": "Kayan Otobüs",
    "titleEn": "The Runaway Bus",
    "headlineEn": "HERO STOPS THE RUNAWAY BUS!",
@@ -1578,6 +1597,7 @@
      "emoji": "🚌",
      "kind": "CITY",
      "problem": "CHASE",
+     "actor": "🚌",
      "successTr": "Otobüsü durdurdun! Kimse zarar görmedi."
     },
     {
@@ -1619,6 +1639,7 @@
   {
    "id": "r_cake_thief",
    "emoji": "🎂",
+   "rescued": "🎂",
    "titleTr": "Kaçan Pasta",
    "titleEn": "The Stolen Cake",
    "headlineEn": "HERO CATCHES THE CAKE THIEF!",
@@ -1673,6 +1694,7 @@
      "emoji": "🦹",
      "kind": "CITY",
      "problem": "CHASE",
+     "actor": "thief",
      "successTr": "Hırsızı yakaladın! Pasta Selin'e geri döndü."
     },
     {
@@ -1714,6 +1736,7 @@
   {
    "id": "r_zoo_monkey",
    "emoji": "🐒",
+   "rescued": "🧢",
    "titleTr": "Şapkayı Çalan Maymun",
    "titleEn": "The Monkey and the Hat",
    "headlineEn": "HERO CATCHES THE NAUGHTY MONKEY!",
@@ -1768,6 +1791,7 @@
      "emoji": "🐒",
      "kind": "PARK",
      "problem": "CHASE",
+     "actor": "🐒",
      "successTr": "Maymunu yakaladın! Şapka Ece'ye geri döndü."
     },
     {
@@ -1809,6 +1833,7 @@
   {
    "id": "r_runaway_dog",
    "emoji": "🐕",
+   "rescued": "🐕",
    "titleTr": "Kaçan Köpek",
    "titleEn": "The Runaway Dog",
    "headlineEn": "HERO CATCHES THE RUNAWAY DOG!",
@@ -1863,6 +1888,7 @@
      "emoji": "🐕",
      "kind": "PARK",
      "problem": "CHASE",
+     "actor": "🐕",
      "successTr": "Boncuğu yakaladın! Ela'nın yanına güvenle döndü."
     },
     {
@@ -1904,6 +1930,7 @@
   {
    "id": "r_jewel_thief",
    "emoji": "👑",
+   "rescued": "👑",
    "titleTr": "Müzedeki Altın Taç",
    "titleEn": "The Golden Crown",
    "headlineEn": "HERO CATCHES THE CROWN THIEF!",
@@ -1958,6 +1985,7 @@
      "emoji": "🦹",
      "kind": "NIGHT",
      "problem": "CHASE",
+     "actor": "thief",
      "successTr": "Hırsızı yakaladın! Altın taç müzeye geri döndü."
     },
     {
@@ -1999,6 +2027,7 @@
   {
    "id": "r_falling_plane",
    "emoji": "✈️",
+   "rescued": "🧑‍✈️",
    "titleTr": "Düşen Küçük Uçak",
    "titleEn": "The Falling Little Plane",
    "headlineEn": "HERO SAVES THE LITTLE PLANE!",
@@ -2094,6 +2123,7 @@
   {
    "id": "r_car_rock",
    "emoji": "🚗",
+   "rescued": "👩‍👦",
    "titleTr": "Yoldaki Kaya",
    "titleEn": "The Rock on the Road",
    "headlineEn": "HERO CLEARS THE MOUNTAIN ROAD!",
@@ -2189,6 +2219,7 @@
   {
    "id": "r_broken_bridge",
    "emoji": "🌉",
+   "rescued": "🧒",
    "titleTr": "Kırık Köprü",
    "titleEn": "The Broken Bridge",
    "headlineEn": "HERO FIXES THE BROKEN BRIDGE!",
@@ -2284,6 +2315,7 @@
   {
    "id": "r_tree_road",
    "emoji": "🚑",
+   "rescued": "🚑",
    "titleTr": "Devrilen Ağaç",
    "titleEn": "The Fallen Tree",
    "headlineEn": "HERO CLEARS THE ROAD FAST!",
@@ -2379,6 +2411,7 @@
   {
    "id": "r_train_stuck",
    "emoji": "🚂",
+   "rescued": "🚂",
    "titleTr": "Duran Tren",
    "titleEn": "The Stuck Train",
    "headlineEn": "HERO CLEARS THE TRAIN TRACK!",
@@ -2474,6 +2507,7 @@
   {
    "id": "r_stuck_elevator",
    "emoji": "🛗",
+   "rescued": "👴",
    "titleTr": "Takılan Asansör",
    "titleEn": "The Stuck Elevator",
    "headlineEn": "HERO FREES THE STUCK ELEVATOR!",
@@ -2569,6 +2603,7 @@
   {
    "id": "r_house_fire",
    "emoji": "🏠",
+   "rescued": "🐈",
    "titleTr": "Mutfaktaki Yangın",
    "titleEn": "The Kitchen Fire",
    "headlineEn": "HERO STOPS THE KITCHEN FIRE!",
@@ -2664,6 +2699,7 @@
   {
    "id": "r_forest_fire",
    "emoji": "🦊",
+   "rescued": "🦊",
    "titleTr": "Ormandaki Yangın",
    "titleEn": "The Forest Fire",
    "headlineEn": "HERO PUTS OUT THE FOREST FIRE!",
@@ -2759,6 +2795,7 @@
   {
    "id": "r_bakery_oven",
    "emoji": "🥖",
+   "rescued": "🍞",
    "titleTr": "Fırıncının Fırını",
    "titleEn": "The Baker's Oven",
    "headlineEn": "HERO SAVES THE BAKER'S BREAD!",
@@ -2854,6 +2891,7 @@
   {
    "id": "r_campfire",
    "emoji": "⛺",
+   "rescued": "⛺",
    "titleTr": "Kamp Ateşi",
    "titleEn": "The Campfire",
    "headlineEn": "HERO PUTS OUT THE TENT FIRE!",
@@ -2949,6 +2987,7 @@
   {
    "id": "r_barn_fire",
    "emoji": "🐴",
+   "rescued": "🐴",
    "titleTr": "Köydeki Ahır",
    "titleEn": "The Village Barn",
    "headlineEn": "HERO SAVES THE HORSES TONIGHT!",
@@ -3044,6 +3083,7 @@
   {
    "id": "r_school_fire",
    "emoji": "🏫",
+   "rescued": "🧒",
    "titleTr": "Okulun Laboratuvarı",
    "titleEn": "The School Lab",
    "headlineEn": "HERO PUTS OUT THE SCHOOL FIRE!",
@@ -3139,6 +3179,7 @@
   {
    "id": "r_cave_lost",
    "emoji": "🔦",
+   "rescued": "👧",
    "titleTr": "Mağaradaki Kardeşler",
    "titleEn": "The Siblings in the Cave",
    "headlineEn": "HERO FINDS THE LOST SIBLINGS!",
@@ -3234,6 +3275,7 @@
   {
    "id": "r_power_cut",
    "emoji": "🏥",
+   "rescued": "👩‍⚕️",
    "titleTr": "Karanlık Şehir",
    "titleEn": "The Dark City",
    "headlineEn": "HERO LIGHTS THE WAY TO HOSPITAL!",
@@ -3329,6 +3371,7 @@
   {
    "id": "r_lost_child_night",
    "emoji": "🎡",
+   "rescued": "👧",
    "titleTr": "Panayırdaki Kayıp Kız",
    "titleEn": "The Lost Girl at the Fair",
    "headlineEn": "HERO FINDS THE LOST LITTLE GIRL!",
@@ -3424,6 +3467,7 @@
   {
    "id": "r_mine_puppy",
    "emoji": "🐕",
+   "rescued": "🐕",
    "titleTr": "Tünelde Yavru",
    "titleEn": "The Puppy in the Tunnel",
    "headlineEn": "HERO RESCUES THE LITTLE PUPPY!",
@@ -3519,6 +3563,7 @@
   {
    "id": "r_museum_dark",
    "emoji": "🔑",
+   "rescued": "🔑",
    "titleTr": "Müzenin Kayıp Anahtarı",
    "titleEn": "The Museum's Lost Key",
    "headlineEn": "HERO FINDS THE MUSEUM KEY!",
@@ -3614,6 +3659,7 @@
   {
    "id": "r_owl_forest",
    "emoji": "🦉",
+   "rescued": "🦉",
    "titleTr": "Yuvasını Kaybeden Baykuş",
    "titleEn": "The Owl Who Lost Its Nest",
    "headlineEn": "HERO HELPS THE LITTLE OWL HOME!",
@@ -3709,6 +3755,7 @@
   {
    "id": "r_runaway_horse",
    "emoji": "🐴",
+   "rescued": "🐴",
    "titleTr": "Kaçan At",
    "titleEn": "The Runaway Horse",
    "headlineEn": "HERO CALMS THE SCARED HORSE!",
@@ -3804,6 +3851,7 @@
   {
    "id": "r_baby_elephant",
    "emoji": "🐘",
+   "rescued": "🐘",
    "titleTr": "Kayıp Yavru Fil",
    "titleEn": "The Lost Baby Elephant",
    "headlineEn": "HERO REUNITES THE BABY ELEPHANT!",
@@ -3899,6 +3947,7 @@
   {
    "id": "r_bear_cub",
    "emoji": "🐻",
+   "rescued": "🐻",
    "titleTr": "Kovuktaki Yavru Ayı",
    "titleEn": "The Bear Cub in the Hollow",
    "headlineEn": "HERO SAVES THE LITTLE BEAR!",
@@ -3994,6 +4043,7 @@
   {
    "id": "r_storm_dog",
    "emoji": "🐕",
+   "rescued": "🐕",
    "titleTr": "Fırtınadaki Köpek",
    "titleEn": "The Dog in the Storm",
    "headlineEn": "HERO HELPS THE STORM DOG!",
@@ -4089,6 +4139,7 @@
   {
    "id": "r_lion_thorn",
    "emoji": "🦁",
+   "rescued": "🦁",
    "titleTr": "Patisindeki Diken",
    "titleEn": "The Thorn in the Lion's Paw",
    "headlineEn": "HERO PULLS THE THORN OUT!",
@@ -4184,6 +4235,7 @@
   {
    "id": "r_dolphin_net",
    "emoji": "🐬",
+   "rescued": "🐬",
    "titleTr": "Ağa Takılan Yunus",
    "titleEn": "The Dolphin in the Net",
    "headlineEn": "HERO FREES THE DOLPHIN!",
@@ -4279,6 +4331,7 @@
   {
    "id": "r_plane_pirate",
    "emoji": "🏴‍☠️",
+   "rescued": "🧑‍✈️",
    "titleTr": "Uçağı Kaçıran Korsan",
    "titleEn": "The Pirate Who Took the Plane",
    "headlineEn": "HERO STOPS THE PIRATE PLANE!",
@@ -4333,6 +4386,7 @@
      "emoji": "🏴‍☠️",
      "kind": "CITY",
      "problem": "VILLAIN",
+     "actor": "pirate",
      "successTr": "Kaptan Kanca'yı durdurdun! Yolcular güvende."
     },
     {
@@ -4374,6 +4428,7 @@
   {
    "id": "r_robot_bank",
    "emoji": "🤖",
+   "rescued": "💰",
    "titleTr": "Bankayı Soyan Robot",
    "titleEn": "The Robot at the Bank",
    "headlineEn": "HERO STOPS THE BANK ROBOT!",
@@ -4428,6 +4483,7 @@
      "emoji": "🤖",
      "kind": "CITY",
      "problem": "VILLAIN",
+     "actor": "robot",
      "successTr": "Robotu durdurdun! Para güvende."
     },
     {
@@ -4469,6 +4525,7 @@
   {
    "id": "r_park_bully",
    "emoji": "😤",
+   "rescued": "⚽",
    "titleTr": "Kabadayı Yiğit",
    "titleEn": "The Park Bully",
    "headlineEn": "HERO MAKES A NEW FRIEND!",
@@ -4523,6 +4580,7 @@
      "emoji": "😤",
      "kind": "PARK",
      "problem": "VILLAIN",
+     "actor": "😤",
      "successTr": "Yiğit'i durdurdun! Top artık güvende."
     },
     {
@@ -4564,6 +4622,7 @@
   {
    "id": "r_pirate_ship",
    "emoji": "🏴‍☠️",
+   "rescued": "💰",
    "titleTr": "Köyün Hazinesi",
    "titleEn": "The Village Treasure",
    "headlineEn": "HERO SAVES THE VILLAGE TREASURE!",
@@ -4618,6 +4677,7 @@
      "emoji": "🏴‍☠️",
      "kind": "NIGHT",
      "problem": "VILLAIN",
+     "actor": "pirate",
      "successTr": "Korsanı durdurdun! Hazine köyde kaldı."
     },
     {
@@ -4659,6 +4719,7 @@
   {
    "id": "r_freeze_villain",
    "emoji": "🥶",
+   "rescued": "🏙️",
    "titleTr": "Şehri Dondurmak İsteyen Buz Adam",
    "titleEn": "The Man Who Wanted to Freeze the City",
    "headlineEn": "HERO MELTS THE ICE MAN!",
@@ -4713,6 +4774,7 @@
      "emoji": "🥶",
      "kind": "CITY",
      "problem": "VILLAIN",
+     "actor": "🥶",
      "successTr": "Buz Adam'ı durdurdun! Şehir yine sıcacık."
     },
     {
@@ -4754,6 +4816,7 @@
   {
    "id": "r_port_smugglers",
    "emoji": "🦹",
+   "rescued": "🦜",
    "titleTr": "Limandaki Kaçakçılar",
    "titleEn": "The Port Smugglers",
    "headlineEn": "HERO SAVES THE RARE BIRDS!",
@@ -4808,6 +4871,7 @@
      "emoji": "🦹",
      "kind": "NIGHT",
      "problem": "VILLAIN",
+     "actor": "🦹",
      "successTr": "Kaçakçıları durdurdun! Kuşlar artık güvende."
     },
     {
